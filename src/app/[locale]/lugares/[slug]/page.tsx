@@ -35,5 +35,5 @@ export default async function PlacePage({params}:{params:Params}) {
     <section className="mt-10 border-t pt-6" style={{borderColor:'var(--border-color)'}}><h2 className="text-xl font-semibold mb-3">{l.sources}</h2><ul className="space-y-2">{p.place.sources.map(([name,url])=><li key={url}><a className="underline" href={url}>{name} ↗</a></li>)}</ul><p className="text-sm mt-4" style={{color:'var(--text-muted)'}}>{l.checked}</p></section>
     <p className="mt-8">{l.other}: <a className="underline" href={`/${locale}/lugares/${other}`}>{places[other][p.locale].name}</a></p>
     <nav aria-label={l.language} className="mt-6 flex gap-4"><a href={`/es/lugares/${slug}`}>Español</a><a href={`/en/lugares/${slug}`}>English</a><a href={`/zh/lugares/${slug}`}>中文</a></nav>
-  </article></main><Footer/></>;
+  </article></main>{p.slug==='tazumal' && ['es','en','zh'].includes(locale) && <aside data-tazumal-companion className="max-w-4xl mx-auto px-6 pb-12" style={{color:'var(--text-primary)'}}><a className="underline underline-offset-4" href={`/${locale}/guias/tazumal-arquitectura-museo`}>{({es:'Entender Tazumal: arquitectura y Museo Stanley H. Boggs',en:'Understand Tazumal: architecture and the Stanley H. Boggs Museum',zh:'看懂塔苏马尔：遗址建筑与博格斯博物馆'} as const)[p.locale]}</a></aside>}<Footer/></>;
 }
