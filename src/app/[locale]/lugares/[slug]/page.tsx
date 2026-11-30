@@ -12,7 +12,7 @@ const labels = {
 const base='https://cerroverdeelsalvador.com';
 type Params = Promise<{locale:string; slug:string}>;
 function getPlace(locale:string, slug:string) {
-  if (!(locale in labels) || !(slug in places)) notFound();
+  if (!Object.hasOwn(labels, locale) || !Object.hasOwn(places, slug)) notFound();
   return {locale:locale as PlaceLocale, slug:slug as PlaceSlug, place:places[slug as PlaceSlug]};
 }
 export function generateStaticParams() { return Object.keys(places).map(slug => ({slug})); }
@@ -23,7 +23,9 @@ export async function generateMetadata({params}:{params:Params}):Promise<Metadat
 }
 export default async function PlacePage({params}:{params:Params}) {
   const {locale,slug}=await params; const p=getPlace(locale,slug); setRequestLocale(locale);
-  const c=p.place[p.locale], l=labels[p.locale], other=slug==='tazumal'?'sihuatehuacan':'tazumal';
+  const c=p.place[p.locale], l=labels[p.locale];
+  const related: Record<PlaceSlug, PlaceSlug> = {tazumal:'casa-blanca', 'casa-blanca':'tazumal', sihuatehuacan:'atecozol', atecozol:'sihuatehuacan'};
+  const other=related[p.slug];
   return <><header style={{background:"var(--bg-secondary)",color:"var(--text-primary)"}} className="px-4 py-5"><div className="max-w-4xl mx-auto"><a href={`/${locale}`} className="font-display font-semibold">Parque Natural Cerro Verde</a></div></header><main className="section-padding"><article className="max-w-4xl mx-auto" style={{color:'var(--text-primary)'}}>
     <a className="underline" href={`/${locale}`}>← {l.back}</a>
     <h1 className="font-display text-4xl sm:text-5xl font-semibold mt-8 mb-4">{c.name}</h1>

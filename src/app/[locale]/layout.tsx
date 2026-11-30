@@ -159,15 +159,6 @@ export default async function LocaleLayout({
         {/* Canonical 规范网址 */}
         {/* 由 generateMetadata 的 alternates.canonical 输出，这里保持 HTML 顺序稳定 */}
 
-        {/* Open Graph Image 主图 */}
-        <meta property="og:image" content={heroImageUrl} />
-        <meta
-          property="og:image:alt"
-          content={`${site.fullName} - Main view in ${site.city}, ${site.country}`}
-        />
-        <meta property="og:image:width" content="1200" />
-        <meta property="og:image:height" content="900" />
-
         {/* PWA */}
         <meta name="theme-color" content="#234830" />
         <meta name="mobile-web-app-capable" content="yes" />
