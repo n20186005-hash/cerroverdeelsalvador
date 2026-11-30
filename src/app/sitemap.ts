@@ -5,7 +5,7 @@ export const dynamic = 'force-static';
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = 'https://cerroverdeelsalvador.com';
   const locales = ['zh', 'en', 'es'];
-  const routes = ['', '/privacy-policy', '/terms-of-service', '/cookie-settings', '/lugares/tazumal', '/lugares/sihuatehuacan', '/lugares/casa-blanca', '/lugares/atecozol'];
+  const routes = ['', '/privacy-policy', '/terms-of-service', '/cookie-settings', '/lugares/tazumal', '/lugares/sihuatehuacan', '/lugares/casa-blanca', '/lugares/atecozol', '/lugares/joya-de-ceren', '/lugares/san-andres'];
 
   const sitemap: MetadataRoute.Sitemap = [];
 
