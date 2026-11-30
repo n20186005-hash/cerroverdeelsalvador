@@ -119,6 +119,7 @@ export default async function HomePage({
         <Reviews />
         <MapEmbed />
         <NearbySection />
+        <section className="px-4 sm:px-6 pb-12"><div className="max-w-5xl mx-auto"><h2 className="font-display text-2xl font-semibold mb-4">{locale === 'zh' ? '探索其他目的地' : locale === 'en' ? 'Explore other destinations' : 'Descubre otros destinos'}</h2><ul className="space-y-3"><li><a className="underline" href={`/${locale}/lugares/tazumal`}>{locale === 'zh' ? '塔苏马尔考古公园' : locale === 'en' ? 'Tazumal Archaeological Park' : 'Parque Arqueológico Tazumal'}</a></li><li><a className="underline" href={`/${locale}/lugares/sihuatehuacan`}>{locale === 'zh' ? '西瓦特瓦坎休闲公园' : locale === 'en' ? 'Sihuatehuacán Recreational Park' : 'Parque Recreativo Sihuatehuacán'}</a></li></ul></div></section>
         <SeasonsSection />
         <PersonasSection />
         <ItinerarySection />
