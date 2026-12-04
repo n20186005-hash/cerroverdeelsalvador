@@ -1,0 +1,932 @@
+{
+  "santa-ana-volcan": {
+    "management": "MARN",
+    "es": {
+      "history": "La erupción de 2005 forma parte de la historia reciente del Ilamatepec. En el borde, fíjate en el contraste entre las paredes del cráter y la laguna interior.",
+      "route": [
+        "Llega al punto de guías de Cerro Verde",
+        "Sigue al guía hasta el borde habilitado",
+        "Regresa con el grupo por el sendero de subida"
+      ],
+      "note": "No bajes hacia la laguna del cráter. La vista se disfruta desde el tramo abierto del borde."
+    },
+    "en": {
+      "history": "The 2005 eruption is part of Ilamatepec’s recent history. At the rim, look for the contrast between the crater walls and the lake below.",
+      "route": [
+        "Check in at the Cerro Verde guide point",
+        "Follow the guide to the authorized rim",
+        "Return with the group along the ascent route"
+      ],
+      "note": "Stay above the crater lake. The open rim section is the place to see it."
+    },
+    "zh": {
+      "history": "2005 年的喷发是伊拉马特佩克近代火山史的一部分。到火山口边缘，可观察内壁和湖面的对比。",
+      "route": [
+        "先到绿山导览集合点",
+        "跟随向导走到获准开放的火山口边缘",
+        "随队沿登山步道返回"
+      ],
+      "note": "从开放的火山口边缘观湖，不下到湖边。"
+    }
+  },
+  "izalco-volcan": {
+    "management": "MARN",
+    "es": {
+      "history": "Izalco registró su última erupción en 1966. La forma cónica y las pendientes oscuras se distinguen especialmente bien desde el bosque de Cerro Verde.",
+      "route": [
+        "Ubica la salida guiada en Cerro Verde",
+        "Observa el cono antes de iniciar el descenso",
+        "Reserva fuerzas para la subida de regreso al parque"
+      ],
+      "note": "Como la ruta vuelve a subir al parque, calcula el esfuerzo de ida y vuelta, no solo el del cono."
+    },
+    "en": {
+      "history": "Izalco last erupted in 1966. Its cone and dark slopes are especially clear from Cerro Verde’s forest edge.",
+      "route": [
+        "Find the guided departure in Cerro Verde",
+        "Look at the cone before the initial descent",
+        "Save energy for the climb back to the park"
+      ],
+      "note": "Budget for the whole round trip. The climb back to Cerro Verde adds effort after the volcano."
+    },
+    "zh": {
+      "history": "伊萨尔科最近一次喷发是在 1966 年。从绿山森林边缘尤其容易辨认深色山坡和圆锥形轮廓。",
+      "route": [
+        "在绿山找到向导集合点",
+        "出发下坡前观察火山锥",
+        "给返程爬回公园留足体力"
+      ],
+      "note": "估算全程体力时，也要算上从火山脚爬回绿山公园的一段。"
+    }
+  },
+  "lago-coatepeque": {
+    "management": "ASA",
+    "es": {
+      "history": "El lago ocupa una caldera volcánica. Desde arriba se entiende la forma de la cuenca, mientras que en la ribera destacan las pendientes que bajan directamente al agua.",
+      "route": [
+        "Elige un mirador o un acceso ribereño concreto",
+        "Empieza por el mirador si quieres leer la caldera",
+        "Continúa por carretera hasta el acceso que hayas elegido"
+      ],
+      "note": "Usa el nombre del establecimiento ribereño para navegar hasta su entrada. Un marcador del lago puede quedar sobre el agua."
+    },
+    "en": {
+      "history": "The lake occupies a volcanic caldera. From above you can read the shape of the basin, while the shore shows how steeply the slopes descend to it.",
+      "route": [
+        "Choose a specific viewpoint or shore venue",
+        "Start high to read the shape of the caldera",
+        "Drive on to your chosen lakeside entrance"
+      ],
+      "note": "Navigate to the lakeside venue by name. A pin for the whole lake can land on the water."
+    },
+    "zh": {
+      "history": "湖泊占据一座火山口洼地。高处适合看盆地形状，湖边则看得清山坡如何陡降到水面。",
+      "route": [
+        "先选定观景台或具体湖岸入口",
+        "想看清火山口轮廓就先上观景台",
+        "再沿公路前往选定的湖岸入口"
+      ],
+      "note": "去湖畔设施时，用设施名称导航到门口。整座湖的定位点可能落在水面上。"
+    }
+  },
+  "catedral-santa-ana": {
+    "management": "DIO-SA",
+    "es": {
+      "history": "La fachada neogótica se reconoce por los arcos apuntados, las torres gemelas y las líneas verticales que guían la vista desde la portada hasta el remate.",
+      "route": [
+        "Cruza el Parque Libertad para ver las dos torres",
+        "Acércate por el frente para mirar la portada",
+        "Si el templo recibe visitas, recorre la nave guardando silencio"
+      ],
+      "note": "Para encuadrar las dos torres completas, empieza al otro lado del Parque Libertad."
+    },
+    "en": {
+      "history": "Pointed arches, twin towers and vertical lines draw the eye from the entrance to the top of the neo-Gothic façade.",
+      "route": [
+        "Cross Parque Libertad for both towers in view",
+        "Approach from the front to study the doorway",
+        "If the church is receiving visitors, walk quietly through the nave"
+      ],
+      "note": "For a photograph of both towers, start across Parque Libertad."
+    },
+    "zh": {
+      "history": "尖拱、双塔和上扬的垂直线条构成哥特复兴式立面，从入口一路把视线引向塔顶。",
+      "route": [
+        "走到自由公园对面看双塔",
+        "从正面走近看门廊",
+        "教堂接待游客时安静地沿中殿参观"
+      ],
+      "note": "拍完整双塔时，先到自由公园另一边取景。"
+    }
+  },
+  "parque-libertad-santa-ana": {
+    "management": "MUNI-SA",
+    "es": {
+      "history": "La plaza permite leer la historia urbana de Santa Ana en una sola vuelta: la catedral, el teatro y el palacio municipal representan la vida religiosa, cultural y cívica del centro.",
+      "route": [
+        "Empieza en la zona arbolada del parque",
+        "Camina por el lado de la catedral hacia el teatro",
+        "Completa el circuito frente a la alcaldía"
+      ],
+      "note": "La plaza funciona como paseo exterior aunque los edificios vecinos estén cerrados."
+    },
+    "en": {
+      "history": "A lap of the square tells part of Santa Ana’s urban history. The cathedral, theatre and city hall represent its religious, cultural and civic life.",
+      "route": [
+        "Start from the tree-lined part of the square",
+        "Walk past the cathedral toward the theatre",
+        "Complete the loop in front of city hall"
+      ],
+      "note": "The square works as an outdoor walk even when neighboring buildings are closed."
+    },
+    "zh": {
+      "history": "绕广场一圈便能读出圣安娜的城市脉络：主教座堂、剧院和市政厅分别对应宗教、文化与公共生活。",
+      "route": [
+        "从广场树荫下出发",
+        "沿教堂一侧走向剧院",
+        "经过市政厅前方转回广场"
+      ],
+      "note": "即使附近建筑闭馆，广场本身也可以安排成一段户外步行游览。"
+    }
+  },
+  "palacio-municipal-santa-ana": {
+    "management": "MUNI-SA",
+    "es": {
+      "history": "La alcaldía forma parte del conjunto cívico del Parque Libertad. Busca la repetición de arcos y la simetría de la fachada antes de acercarte a la puerta.",
+      "route": [
+        "Busca la fachada desde el parque",
+        "Camina de un extremo al otro de los arcos",
+        "Dirígete al teatro por el perímetro de la plaza"
+      ],
+      "note": "El paseo se puede hacer desde el espacio público. Para entrar en dependencias municipales, sigue las indicaciones del personal."
+    },
+    "en": {
+      "history": "City hall is part of the civic ensemble around Parque Libertad. Look for the repeating arches and the symmetry of the façade before approaching the door.",
+      "route": [
+        "Pick out the façade from the square",
+        "Walk the length of the arches",
+        "Use the plaza perimeter to reach the theatre"
+      ],
+      "note": "The exterior is visible from public space. Ask staff about entering municipal premises."
+    },
+    "zh": {
+      "history": "市政厅属于自由公园周边的公共建筑群。走近门口前，可以先看连续拱券和立面的对称布局。",
+      "route": [
+        "先从公园认出市政厅立面",
+        "沿拱廊一端走到另一端",
+        "再沿广场外围走到剧院"
+      ],
+      "note": "外观可从公共空间欣赏。若要进入市政办公区域，听从工作人员指引。"
+    }
+  },
+  "calvario-santa-ana": {
+    "management": "DIO-SA",
+    "es": {
+      "history": "El Calvario es una parada del mapa patrimonial de Santa Ana. Su pórtico de columnas y su campanario ofrecen un contraste con el perfil puntiagudo de la catedral.",
+      "route": [
+        "Sitúate frente a la iglesia en la acera",
+        "Acércate a la entrada para ver las columnas",
+        "Vuelve a pie al entorno del Parque Libertad"
+      ],
+      "note": "Durante la misa puedes completar el paseo exterior y dejar el interior para después del oficio."
+    },
+    "en": {
+      "history": "El Calvario features on Santa Ana’s heritage map. Its columned portico and bell tower contrast with the cathedral’s pointed silhouette.",
+      "route": [
+        "Start on the sidewalk opposite the church",
+        "Approach the entrance to see the columns",
+        "Walk back toward Parque Libertad"
+      ],
+      "note": "During Mass, walk around the exterior and leave the interior until after the service."
+    },
+    "zh": {
+      "history": "加尔瓦里奥教堂位于圣安娜历史建筑游览图上。柱廊和钟塔与主教座堂的尖塔轮廓很不一样。",
+      "route": [
+        "先在人行道对面看教堂",
+        "走近入口看柱廊",
+        "再步行回自由公园一带"
+      ],
+      "note": "遇到弥撒可先看外观，等仪式结束后再问能否进入。"
+    }
+  },
+  "laguna-cuscachapa": {
+    "management": "CENDEPESCA",
+    "es": {
+      "history": "La laguna forma parte del paisaje de Chalchuapa, donde el agua y la vegetación ofrecen un cambio de ritmo después de los recintos arqueológicos.",
+      "route": [
+        "Escribe Cuzcachapa o Cuscachapa en el mapa",
+        "Busca un punto de vista público desde tierra firme",
+        "Regresa al centro por el mismo acceso"
+      ],
+      "note": "Para un paseo corto basta con un punto en la ribera. Evita convertirlo en una vuelta completa sin conocer los accesos."
+    },
+    "en": {
+      "history": "The lagoon is part of Chalchuapa’s landscape. Water and vegetation offer a change of pace after the archaeological sites.",
+      "route": [
+        "Try Cuzcachapa or Cuscachapa on the map",
+        "Find a public viewpoint on firm ground",
+        "Return to town by the same access"
+      ],
+      "note": "One shore viewpoint is enough for a short visit. Check access before attempting a full loop."
+    },
+    "zh": {
+      "history": "这片湖水和岸边植被是查尔丘阿帕地貌的一部分。逛完考古遗址后，很适合在这里放慢脚步。",
+      "route": [
+        "地图可搜 Cuzcachapa 或 Cuscachapa",
+        "找到坚实岸边的公共观景点",
+        "沿原入口返回镇中心"
+      ],
+      "note": "短停选一个湖岸观景点就够。想绕湖一圈，先查清各段岸边是否通行。"
+    }
+  },
+  "iglesia-santiago-chalchuapa": {
+    "management": "PARISH",
+    "es": {
+      "history": "El templo de Santiago Apóstol está en el barrio Santa Cruz. La portada y el remate escalonado concentran la atención en el eje central de la fachada.",
+      "route": [
+        "Llega al cruce de 6.ª avenida norte y 4.ª calle poniente",
+        "Mira el frente desde el espacio público",
+        "Continúa a Tazumal o Casa Blanca como visita independiente"
+      ],
+      "note": "La iglesia y Tazumal tienen accesos distintos. Guarda ambos puntos si vas a combinarlos."
+    },
+    "en": {
+      "history": "Santiago Apóstol Church stands in Barrio Santa Cruz. The entrance and stepped upper edge draw attention to the center of its façade.",
+      "route": [
+        "Go to 6.ª avenida norte and 4.ª calle poniente",
+        "View the front from public space",
+        "Continue to Tazumal or Casa Blanca as a separate visit"
+      ],
+      "note": "The church and Tazumal have separate entrances. Save both pins if you plan to combine them."
+    },
+    "zh": {
+      "history": "圣雅各教堂位于圣克鲁斯街区。门廊和阶梯状立面顶部把视线拉向建筑中轴。",
+      "route": [
+        "前往第六北大道与第四西街交会处",
+        "在公共空间看正立面",
+        "再分别安排塔苏马尔或卡萨布兰卡的参观"
+      ],
+      "note": "教堂与塔苏马尔各有入口。当天都去的话，把两个定位点分别存好。"
+    }
+  },
+  "laguna-verde-apaneca": {
+    "management": "WETLAND",
+    "es": {
+      "history": "Laguna Verde tiene origen tectónico-volcánico. Mira cómo el borde de juncos y otras plantas marca la transición entre el agua y las laderas altas.",
+      "route": [
+        "Pregunta por el camino de Laguna Verde en Apaneca",
+        "Sube por el acceso indicado",
+        "Completa la visita en una parte firme de la ribera"
+      ],
+      "note": "Si contratas transporte local, acuerda el punto de recogida antes de bajar a la orilla."
+    },
+    "en": {
+      "history": "Laguna Verde formed through tectonic and volcanic processes. Look for the reeds and other plants that mark the transition from water to hillside.",
+      "route": [
+        "Ask for the Laguna Verde road in Apaneca",
+        "Take the indicated approach uphill",
+        "Finish at a firm stretch of shore"
+      ],
+      "note": "If you arrange local transport, agree on pickup before going down to the shore."
+    },
+    "zh": {
+      "history": "绿湖由构造与火山活动形成。可以观察水边芦苇和其他植物如何连接湖面与周围山坡。",
+      "route": [
+        "在阿帕内卡问清通往绿湖的路",
+        "沿指引上山",
+        "在稳固的湖岸位置停留观景"
+      ],
+      "note": "安排当地接送时，在走到湖岸之前就约好回程上车点。"
+    }
+  },
+  "laguna-las-ninfas": {
+    "management": "WETLAND",
+    "es": {
+      "history": "El rasgo distintivo de Las Ninfas es su vegetación flotante. Detente para observar las hojas sobre el agua y el anillo de vegetación que rodea la laguna.",
+      "route": [
+        "Guarda Las Ninfas por su nombre antes de salir de Apaneca",
+        "Sigue su acceso de montaña",
+        "Observa las plantas desde el borde firme y vuelve por el mismo camino"
+      ],
+      "note": "Laguna Verde y Las Ninfas tienen accesos distintos. Guarda el mapa de cada una."
+    },
+    "en": {
+      "history": "Floating vegetation distinguishes Las Ninfas. Pause to look at the leaves on the surface and the ring of plants around the lagoon.",
+      "route": [
+        "Save Las Ninfas by name before leaving Apaneca",
+        "Follow its mountain approach",
+        "View the plants from firm ground and retrace your route"
+      ],
+      "note": "Laguna Verde and Las Ninfas have different approaches. Save both maps separately."
+    },
+    "zh": {
+      "history": "拉斯宁法斯湖的辨识点是浮水植物。可停下来看看水面叶片和环绕湖岸的一圈植被。",
+      "route": [
+        "离开阿帕内卡前存好拉斯宁法斯湖的地点",
+        "沿该湖的上山路线前往",
+        "站在稳固岸边看浮水植物，再原路返回"
+      ],
+      "note": "绿湖与拉斯宁法斯湖的进山入口不同，两张地图要分开保存。"
+    }
+  },
+  "apaneca": {
+    "management": "MUNI-AT",
+    "es": {
+      "history": "El centro de Apaneca enlaza la plaza y el templo con calles en pendiente. Su entorno de cafetales explica el carácter del pueblo como parada de montaña de la Ruta de las Flores.",
+      "route": [
+        "Empieza junto al parque del pueblo",
+        "Rodea la iglesia para ver el cambio de pendiente",
+        "Vuelve al centro para organizar una salida hacia una de las lagunas"
+      ],
+      "note": "El paseo urbano y la subida a las lagunas son tramos distintos. Puedes hacer solo el pueblo en una parada corta."
+    },
+    "en": {
+      "history": "Apaneca’s central square and church meet sloping streets. The surrounding coffee country gives the town its place on the mountain section of the Flower Route.",
+      "route": [
+        "Start by the town park",
+        "Walk around the church to see how the slopes change",
+        "Return to the center to arrange a lagoon outing"
+      ],
+      "note": "The town walk and the climb to the lakes are separate outings. For a short stop, stick to the town."
+    },
+    "zh": {
+      "history": "阿帕内卡的广场和教堂连着坡道街巷。周边咖啡山乡构成花之路这一站的特色。",
+      "route": [
+        "从镇上的公园出发",
+        "绕到教堂侧面感受坡度变化",
+        "回到镇中心安排下一段湖区行程"
+      ],
+      "note": "逛小镇与上山去湖区是两段行程，短停可以只逛镇中心。"
+    }
+  },
+  "ataco": {
+    "management": "MUNI-AT",
+    "es": {
+      "history": "Los murales de Ataco forman parte de su recorrido urbano entre talleres y cafés. Mira de cerca cómo los dibujos se adaptan a portones, ventanas y esquinas.",
+      "route": [
+        "Parte del parque central",
+        "Elige dos calles con murales y camina por las aceras",
+        "Termina con una parada de café cerca de la plaza"
+      ],
+      "note": "Para fotografiar una fachada entera, aléjate a la acera opuesta y espera a que pase el tráfico."
+    },
+    "en": {
+      "history": "Ataco’s murals line a town walk through workshops and cafés. Notice how the paintings work around doors, windows and street corners.",
+      "route": [
+        "Leave from the central park",
+        "Pick two mural streets and stay on the sidewalks",
+        "Finish with coffee near the square"
+      ],
+      "note": "Use the opposite sidewalk for a full façade and wait for traffic to clear."
+    },
+    "zh": {
+      "history": "阿塔科的壁画串起工坊与咖啡馆。走近可看画面如何顺着门窗和街角展开。",
+      "route": [
+        "从中心公园出发",
+        "挑两条有壁画的街道沿人行道走",
+        "最后回广场附近喝杯咖啡"
+      ],
+      "note": "想拍完整墙面，可到对面人行道等车辆通过后再拍。"
+    }
+  },
+  "juayua": {
+    "management": "MUNI-SN",
+    "es": {
+      "history": "En Juayúa la plaza y el templo de Santa Lucía ordenan el paseo urbano. Los puestos del fin de semana cambian el uso de la plaza y añaden una parada gastronómica.",
+      "route": [
+        "Empieza por la plaza y mira el templo desde el lado opuesto",
+        "Rodea la plaza por los puestos cuando haya feria",
+        "Regresa al centro antes de emprender el traslado hacia La Calera"
+      ],
+      "note": "Para una parada breve combina el templo y la plaza. Dedica otro tramo a la caminata hacia La Calera."
+    },
+    "en": {
+      "history": "Juayúa’s square and Santa Lucía Church anchor the town walk. Weekend food stalls give the square a different rhythm.",
+      "route": [
+        "Start in the square and view the church from across it",
+        "Walk the perimeter past the stalls when the fair is on",
+        "Return to the center before heading separately to La Calera"
+      ],
+      "note": "For a brief stop, combine the church and square. Allow a separate stretch of time for the Calera walk."
+    },
+    "zh": {
+      "history": "瓦尤阿的广场与圣卢西亚教堂是镇中心步行的起点。周末美食摊位让广场换了一种节奏。",
+      "route": [
+        "从广场出发，在对面看教堂",
+        "集市开放时沿广场外围逛摊位",
+        "先回镇中心，再另安排去拉卡莱拉瀑布"
+      ],
+      "note": "短停可把教堂与广场一起看，瀑布步行另留一段时间。"
+    }
+  },
+  "chorros-calera": {
+    "management": "LOCAL",
+    "es": {
+      "history": "En La Calera el agua brota de las paredes rocosas y forma sucesivas caídas. Observa la diferencia entre la pared húmeda, el bosque y el cauce al pie.",
+      "route": [
+        "Pregunta en Juayúa por el acceso habilitado",
+        "Baja por el sendero indicado hasta un punto estable de observación",
+        "Sube por la misma ruta antes de que falte luz"
+      ],
+      "note": "Tras la lluvia, decide en el acceso si vale la pena continuar. Las rocas mojadas y el regreso en subida cambian el paseo."
+    },
+    "en": {
+      "history": "At La Calera, water emerges from the rock faces in a series of cascades. Look at the contrast between the wet wall, woodland and stream below.",
+      "route": [
+        "Ask in Juayúa for the designated access",
+        "Follow it down to a stable viewing spot",
+        "Retrace the route uphill before daylight fades"
+      ],
+      "note": "After rain, decide at the entrance whether to continue. Wet rock and the uphill return change the outing."
+    },
+    "zh": {
+      "history": "拉卡莱拉的水从岩壁流出，形成多道瀑布。可观察湿润岩壁、林木与下方溪流之间的层次。",
+      "route": [
+        "在瓦尤阿问清当天开放的入口",
+        "沿指定步道下到稳固观景点",
+        "趁天亮沿原路上坡返回"
+      ],
+      "note": "雨后到入口再决定是否继续。湿滑岩石和返程上坡都会改变行程难度。"
+    }
+  },
+  "salcoatitan": {
+    "management": "MUNI-SN",
+    "es": {
+      "history": "El conjunto alrededor de la plaza reúne templos y espacios de encuentro de un pueblo cafetero. Compara la escala de sus fachadas antes de elegir dónde parar a comer.",
+      "route": [
+        "Empieza en la plaza",
+        "Rodea el conjunto de iglesias desde las aceras",
+        "Regresa por el borde de la plaza para elegir dónde comer"
+      ],
+      "note": "Una vuelta exterior une las fachadas y la plaza sin depender del horario de los templos."
+    },
+    "en": {
+      "history": "The square brings together churches and public gathering places in a coffee-growing town. Compare the scale of the façades before stopping for a meal.",
+      "route": [
+        "Start in the square",
+        "Walk around the church ensemble from the sidewalks",
+        "Return along the square to choose a meal stop"
+      ],
+      "note": "An outdoor loop takes in the façades and square whatever the churches’ schedules."
+    },
+    "zh": {
+      "history": "广场四周有教堂与公共活动空间，是这座咖啡小镇的中心。吃饭前可以先比较两座教堂的立面和尺度。",
+      "route": [
+        "从广场出发",
+        "沿人行道绕教堂建筑群走一圈",
+        "再沿广场边找吃饭的地方"
+      ],
+      "note": "步行绕广场便能看教堂外观，不受礼拜场所开放时段限制。"
+    }
+  },
+  "nahuizalco": {
+    "management": "MUNI-SN",
+    "es": {
+      "history": "La artesanía tejida es parte de la vida comercial del centro. Fíjate en las diferencias de trenzado, grosor y acabado entre cestas, muebles y piezas pequeñas.",
+      "route": [
+        "Empieza en el parque central",
+        "Pasa a los puestos y talleres de los alrededores",
+        "Vuelve al punto de recogida pactado si te quedas hasta el mercado nocturno"
+      ],
+      "note": "Si quieres tomar primeros planos del trabajo artesanal, pide permiso antes de sacar la cámara."
+    },
+    "en": {
+      "history": "Woven crafts are part of downtown trade. Compare the weave, thickness and finish of baskets, furniture and smaller pieces.",
+      "route": [
+        "Start from the central park",
+        "Continue to nearby stalls and workshops",
+        "Return to your agreed pickup point if staying for the night market"
+      ],
+      "note": "Ask permission before taking close-ups of artisans at work."
+    },
+    "zh": {
+      "history": "编织是镇中心商业的一部分。逛摊位时可比较篮筐、家具和小件用品的编法、粗细与收边。",
+      "route": [
+        "从中心公园出发",
+        "走到周边摊位和工坊",
+        "若留下逛夜市，结束后回到约好的上车点"
+      ],
+      "note": "想近拍手艺人工作过程，先征得同意再举相机。"
+    }
+  },
+  "ahuachapan": {
+    "management": "MUNI-AH",
+    "es": {
+      "history": "El Parque Concordia queda entre puntos cívicos y religiosos del centro. Mira cómo la plaza abierta enmarca la parroquia de la Asunción y da perspectiva a sus torres.",
+      "route": [
+        "Entra desde la calle frente a la alcaldía",
+        "Cruza hasta el costado que mira a la iglesia",
+        "Vuelve a la plaza antes de continuar hacia los termales"
+      ],
+      "note": "Para ver la fachada de la iglesia completa, guarda también tiempo para cruzar al lado opuesto de la plaza."
+    },
+    "en": {
+      "history": "Parque Concordia sits among civic and religious landmarks. Its open space frames La Asunción church and gives a clear view of the towers.",
+      "route": [
+        "Enter from the street opposite city hall",
+        "Cross to the side facing the church",
+        "Return to the square before heading out to the springs"
+      ],
+      "note": "Allow time to cross to the far side of the square for the full church façade."
+    },
+    "zh": {
+      "history": "协和公园处在老城公共建筑与教堂之间。开阔场地正好框出圣母升天教堂，也方便看清塔楼。",
+      "route": [
+        "从市政厅对面的街道进广场",
+        "横穿到面向教堂的一侧",
+        "逛完回广场，再搭车去温泉"
+      ],
+      "note": "想把整面教堂拍进去，留几分钟走到广场另一侧。"
+    }
+  },
+  "termales-santa-teresa": {
+    "management": "PRIVATE",
+    "es": {
+      "history": "Las piscinas forman un conjunto escalonado entre arbolado y pasos de piedra. Antes de entrar al agua, observa cómo se conectan las terrazas y elige la zona que mejor te convenga.",
+      "route": [
+        "Ubica la recepción del complejo",
+        "Consulta qué piscinas incluye tu acceso",
+        "Recorre los senderos habilitados entre las terrazas"
+      ],
+      "note": "Consulta en recepción si tu modalidad incluye las mismas zonas que una estancia de hotel."
+    },
+    "en": {
+      "history": "The pools step down through trees and stone walkways. Before entering the water, see how the terraces connect and choose a suitable area.",
+      "route": [
+        "Find the complex reception",
+        "Ask which pools your admission includes",
+        "Use designated paths between terraces"
+      ],
+      "note": "Ask reception which areas your day admission covers if you are not staying overnight."
+    },
+    "zh": {
+      "history": "温泉池沿树木和石径呈阶梯分布。下水前可先看看各层池子怎么连通，再选合适的区域。",
+      "route": [
+        "先到温泉区接待处",
+        "问清入场包含哪些池子",
+        "沿指定通道在各层之间走动"
+      ],
+      "note": "当天往返的游客可在接待处问清日票覆盖哪些区域。"
+    }
+  },
+  "laguna-el-espino": {
+    "management": "MUNI-AH",
+    "es": {
+      "history": "El Espino es un humedal cercano a la carretera de Las Chinamas. Las laderas y la vegetación de orilla permiten leer el relieve de la cuenca desde un solo punto.",
+      "route": [
+        "Sal de Ahuachapán hacia la carretera de Las Chinamas",
+        "Elige un acceso público antes de acercarte al agua",
+        "Vuelve por el mismo punto para recuperar la carretera"
+      ],
+      "note": "Para fotografiar el reflejo, busca un ángulo lateral con pendiente visible y deja libre el paso de la ribera."
+    },
+    "en": {
+      "history": "El Espino is a wetland near the Las Chinamas road. From one shore viewpoint, the slopes and vegetation reveal the shape of the basin.",
+      "route": [
+        "Leave Ahuachapán toward the Las Chinamas road",
+        "Choose public access before approaching the water",
+        "Return by the same point to rejoin the road"
+      ],
+      "note": "For reflections, find a side angle with the slope in view and keep the shore path clear."
+    },
+    "zh": {
+      "history": "埃斯皮诺湖靠近通往拉斯奇纳马斯的公路。从岸边一个观景点就能看清山坡、湿地植被与湖盆的关系。",
+      "route": [
+        "从阿瓦查潘驶向拉斯奇纳马斯公路",
+        "往水边走前先选公共入口",
+        "沿原路回公路"
+      ],
+      "note": "拍倒影时可找看得见山坡的侧面机位，同时给岸边通道留出空间。"
+    }
+  },
+  "parque-central-izalco": {
+    "management": "MUNI-SE",
+    "es": {
+      "history": "El casco histórico conserva casas de corredor como la Casa Barrientos y templos que marcan barrios distintos. La escala baja de las viviendas hace que destaquen los campanarios.",
+      "route": [
+        "Empieza en el parque del centro",
+        "Busca la Casa Barrientos desde la calle",
+        "Continúa por el barrio hacia La Asunción o Los Dolores"
+      ],
+      "note": "Guarda el centro de Izalco como destino urbano. El punto de salida del volcán corresponde a otro recorrido."
+    },
+    "en": {
+      "history": "Izalco’s historic center has veranda houses such as Casa Barrientos and churches marking different neighborhoods. Low houses make the bell towers stand out.",
+      "route": [
+        "Start in the central park",
+        "Find Casa Barrientos from the street",
+        "Continue through the neighborhood toward La Asunción or Los Dolores"
+      ],
+      "note": "Save central Izalco as a town destination. The volcano hike starts elsewhere."
+    },
+    "zh": {
+      "history": "伊萨尔科老城仍可见巴里恩托斯宅邸一类带廊道的住宅，各街区也有自己的教堂。低矮住宅衬得钟塔格外醒目。",
+      "route": [
+        "从中心公园出发",
+        "在街上找到巴里恩托斯宅邸",
+        "继续步行去圣母升天或圣母七苦教堂"
+      ],
+      "note": "逛老城时导航至伊萨尔科市区。登火山是另一条路线，有自己的出发点。"
+    }
+  },
+  "iglesia-asuncion-izalco": {
+    "management": "DIO-SO",
+    "es": {
+      "history": "La iglesia actual y los vestigios del conjunto antiguo permiten observar dos etapas del barrio de La Asunción. Compara la superficie de los muros antiguos con la fachada en uso.",
+      "route": [
+        "Ubica el templo por el nombre La Asunción",
+        "Mira el conjunto antiguo desde el espacio de paso",
+        "Acércate al templo actual por la entrada visible"
+      ],
+      "note": "Para distinguir los dos conjuntos, mira primero desde la calle y evita tocar los muros antiguos."
+    },
+    "en": {
+      "history": "The current church and remnants of the older complex show two phases of La Asunción. Compare the older walls with the façade still in use.",
+      "route": [
+        "Find the church by the name La Asunción",
+        "View the older complex from the public path",
+        "Approach the current church by the visible entrance"
+      ],
+      "note": "Start from the street to distinguish the two complexes and leave the older walls untouched."
+    },
+    "zh": {
+      "history": "现用教堂与旧建筑遗存展示了圣母升天街区的两个时期。可比较旧墙与现用教堂立面的材料和质感。",
+      "route": [
+        "按圣母升天教堂的专名找到地点",
+        "从公共通道看旧建筑遗存",
+        "沿可见入口走近现用教堂"
+      ],
+      "note": "先站在街上辨认两组建筑，参观时不触碰旧墙。"
+    }
+  },
+  "iglesia-dolores-izalco": {
+    "management": "DIO-SO",
+    "es": {
+      "history": "En Los Dolores destacan el remate central y las torres laterales. Da un paso atrás para reconocer la simetría antes de acercarte a los detalles sobre la puerta.",
+      "route": [
+        "Comprueba el nombre completo de la parroquia en el mapa",
+        "Mira la fachada de frente desde la acera",
+        "Continúa por el barrio a pie hacia el siguiente templo"
+      ],
+      "note": "Los Dolores y La Asunción son dos visitas distintas. Usa los enlaces de mapa por separado."
+    },
+    "en": {
+      "history": "Los Dolores has a prominent central crest and flanking towers. Step back to see the symmetry before examining the details above the entrance.",
+      "route": [
+        "Check the parish’s full name on the map",
+        "View the façade head-on from the sidewalk",
+        "Continue on foot through the neighborhood toward the next church"
+      ],
+      "note": "Los Dolores and La Asunción are separate stops. Use their individual map links."
+    },
+    "zh": {
+      "history": "圣母七苦教堂的中部山墙与两侧塔楼尤其醒目。先退远看清对称布局，再近看门上装饰。",
+      "route": [
+        "在地图核对堂区全名",
+        "从人行道正面看教堂",
+        "再沿街区步行去下一座教堂"
+      ],
+      "note": "圣母七苦与圣母升天是两个地点，请分别使用对应地图链接。"
+    }
+  },
+  "catedral-sonsonate": {
+    "management": "DIO-SO",
+    "es": {
+      "history": "El frente azul y blanco de la Santísima Trinidad y sus dos torres forman una referencia visual junto al Parque Rafael Campo, corazón del centro histórico.",
+      "route": [
+        "Llega al Parque Rafael Campo",
+        "Cruza por el paso peatonal hacia la catedral",
+        "Acércate a la portada y consulta el acceso interior"
+      ],
+      "note": "Desde la plaza se ven las dos torres de una vez. Acércate después para los detalles de la entrada."
+    },
+    "en": {
+      "history": "Holy Trinity’s blue-and-white front and twin towers are a landmark by Parque Rafael Campo in the historic center.",
+      "route": [
+        "Arrive at Parque Rafael Campo",
+        "Cross at the pedestrian crossing toward the cathedral",
+        "Approach the entrance and ask about visiting inside"
+      ],
+      "note": "See both towers from the square, then move closer to study the entrance."
+    },
+    "zh": {
+      "history": "圣三一主教座堂的蓝白立面和双塔紧邻拉斐尔·坎波公园，是老城的视觉地标。",
+      "route": [
+        "先到拉斐尔·坎波公园",
+        "从过街通道走到主教座堂",
+        "到门口看门廊并询问入内安排"
+      ],
+      "note": "先在广场看双塔全景，再走近看入口细节。"
+    }
+  },
+  "parque-central-sonsonate": {
+    "management": "MUNI-SC",
+    "es": {
+      "history": "La plaza cívica de Sonsonate tiene un quiosco y una fuente que sirven de referencias para recorrerla. Desde el borde se entiende su relación con la catedral.",
+      "route": [
+        "Cruza la plaza hacia el quiosco",
+        "Bordea la fuente por los pasos peatonales",
+        "Termina del lado de la catedral y elige tu siguiente parada"
+      ],
+      "note": "Puedes usar la plaza como punto de encuentro y guardar la estación ferroviaria como destino aparte."
+    },
+    "en": {
+      "history": "A bandstand and fountain orient visitors in Sonsonate’s civic square. From the edge you can see its relationship with the cathedral.",
+      "route": [
+        "Cross the square toward the bandstand",
+        "Walk around the fountain on the paved paths",
+        "Finish on the cathedral side and choose your next stop"
+      ],
+      "note": "Use the square as a meeting point and save the railway grounds as a separate destination."
+    },
+    "zh": {
+      "history": "松索纳特的公共广场有凉亭和喷泉，可作为步行的参照。站在边缘更容易看清它与主教座堂的关系。",
+      "route": [
+        "穿过广场走向凉亭",
+        "沿步道绕过喷泉",
+        "走到主教座堂一侧再决定下一站"
+      ],
+      "note": "可把广场设作集合点，铁路旧址另存一个目的地。"
+    }
+  },
+  "museo-ferrocarril-sonsonate": {
+    "management": "RAIL",
+    "es": {
+      "history": "La estación conserva la memoria del ferrocarril de Sonsonate. El andén, las vías y los vehículos de distintas épocas explican cómo se organizaban los movimientos de pasajeros y carga.",
+      "route": [
+        "Dirígete a la antigua estación de Sonsonate",
+        "Empieza en el acceso del museo y pregunta por las zonas abiertas",
+        "Sigue el itinerario de visitantes junto al material ferroviario"
+      ],
+      "note": "Para fotografiar la vía, encuadra desde un paso autorizado. No hace falta caminar sobre los rieles."
+    },
+    "en": {
+      "history": "The station preserves Sonsonate’s railway history. Its platform, tracks and surviving vehicles show how the railway handled passengers and freight.",
+      "route": [
+        "Go to Sonsonate’s old station",
+        "Start at museum reception and ask which areas are open",
+        "Follow the visitor route past the railway equipment"
+      ],
+      "note": "Frame the tracks from a designated path. There is no need to step on the rails."
+    },
+    "zh": {
+      "history": "旧车站保留着松索纳特的铁路记忆。从站台、轨道和旧车辆，能看出当年客货运输的布局。",
+      "route": [
+        "先导航到松索纳特旧车站",
+        "到博物馆入口询问开放区域",
+        "沿游客路线观察铁路展品"
+      ],
+      "note": "用指定通道拍出铁轨的延伸线，不必走到轨道上。"
+    }
+  },
+  "barra-santiago": {
+    "management": "MARN",
+    "es": {
+      "history": "La franja de arena separa la costa abierta del estero. Al otro lado del oleaje, los manglares dan al paisaje un aspecto distinto y ofrecen refugio a aves y otra fauna.",
+      "route": [
+        "Elige entre acceso a la playa y embarcadero del estero",
+        "Recorre el tramo de tierra firme cerca de tu acceso",
+        "Si tomas lancha, confirma dónde termina el recorrido"
+      ],
+      "note": "Playa y paseo por el estero merecen puntos de llegada distintos. Guarda ambos si haces la visita completa."
+    },
+    "en": {
+      "history": "The sandbar separates the open coast from the estuary. Behind the surf, mangroves shape a different landscape and provide habitat for birds and other wildlife.",
+      "route": [
+        "Choose between the beach entrance and estuary landing",
+        "Walk the firm stretch near your access point",
+        "If taking a boat, agree where the trip will end"
+      ],
+      "note": "The beach and estuary trip have different arrival points. Save both if you plan to see both sides."
+    },
+    "zh": {
+      "history": "沙洲隔开外海与河口。越过海浪的一侧便是红树林，为鸟类和其他动物提供栖息地。",
+      "route": [
+        "先选海滩入口或河口码头",
+        "在入口附近沿稳固地面步行",
+        "若乘船，先约定行程在哪儿结束"
+      ],
+      "note": "海滩和河口游船各有到达点。想两边都看，就分别保存地图定位。"
+    }
+  },
+  "playa-metalio": {
+    "management": "MUNI-SO",
+    "es": {
+      "history": "Metalío se abre al Pacífico en el litoral de Acajutla. Desde la arena seca se aprecia cómo cambia la anchura de la playa con el oleaje.",
+      "route": [
+        "Sigue la señal de Playa Metalío hasta el acceso elegido",
+        "Camina por arena seca conservando una salida cercana",
+        "Regresa al punto de recogida por el mismo acceso"
+      ],
+      "note": "El letrero de carretera identifica la llegada a Metalío. Antes de caminar, ubica el acceso peatonal preciso."
+    },
+    "en": {
+      "history": "Metalío faces the Pacific on the Acajutla coast. From dry sand, watch how the surf changes the width of the beach.",
+      "route": [
+        "Follow the Playa Metalío sign to your chosen access",
+        "Walk along dry sand and keep an exit nearby",
+        "Return through the same access for pickup"
+      ],
+      "note": "The roadside sign identifies Metalío. Find the actual pedestrian access before setting out."
+    },
+    "zh": {
+      "history": "梅塔利奥海滩位于阿卡胡特拉海岸，面向太平洋。站在干沙上可看海浪如何改变可步行的沙滩宽度。",
+      "route": [
+        "顺着梅塔利奥海滩路牌到选定入口",
+        "沿干沙走，留意附近出口",
+        "从原入口回到约好的上车点"
+      ],
+      "note": "路边标牌识别的是梅塔利奥方向，步行前再确认实际下到海滩的入口。"
+    }
+  },
+  "playa-los-cobanos": {
+    "management": "MARN",
+    "es": {
+      "history": "Los Cóbanos combina roca volcánica y ambiente marino protegido. Desde tierra firme observa las formas oscuras de la costa y los cambios de textura donde llega el agua.",
+      "route": [
+        "Llega al poblado de Los Cóbanos",
+        "Busca un punto de costa estable para ver el litoral",
+        "Si quieres actividad acuática, vuelve al poblado para consultar a un operador"
+      ],
+      "note": "Para ver la roca y el agua de cerca, elige un punto firme en tierra y evita el borde mojado."
+    },
+    "en": {
+      "history": "Los Cóbanos combines volcanic rock and protected coastal waters. From firm ground, look for dark rock forms and changing textures where the water reaches shore.",
+      "route": [
+        "Arrive in Los Cóbanos village",
+        "Find a stable shore viewpoint",
+        "If planning an activity on the water, ask an operator back in the village"
+      ],
+      "note": "For a closer look at rock and water, use firm ground and stay clear of the wet edge."
+    },
+    "zh": {
+      "history": "洛斯科瓦诺斯兼有火山岩岸和受保护水域。从稳固岸边可观察深色岩石与海浪接触处的纹理。",
+      "route": [
+        "先到洛斯科瓦诺斯村",
+        "找稳固的岸边位置观看海岸",
+        "想参加水上活动，再到村里咨询运营者"
+      ],
+      "note": "想近看岩石和海水，可从稳固陆地观察，避开湿滑的水线。"
+    }
+  },
+  "lago-guija": {
+    "management": "GUIJA",
+    "es": {
+      "history": "Desde la ribera salvadoreña se aprecia la escala de este lago compartido con Guatemala. Empieza por situar las laderas lejanas y luego busca un primer plano con vegetación de orilla.",
+      "route": [
+        "Fija desde Metapán un punto concreto de la ribera",
+        "Llega por el acceso elegido y recorre solo el tramo público",
+        "Regresa al mismo acceso antes de seguir a otro paraje"
+      ],
+      "note": "En una excursión corta, es más práctico elegir un solo punto de orilla que intentar rodear el lago."
+    },
+    "en": {
+      "history": "The Salvadoran shore shows the scale of this lake shared with Guatemala. Look first at the distant hills, then use shoreline vegetation to frame the view.",
+      "route": [
+        "Choose a specific shore point from Metapán",
+        "Use the chosen access and walk the public section",
+        "Retrace your steps before moving to another spot"
+      ],
+      "note": "For a short visit, choose one shore access rather than trying to circle the lake."
+    },
+    "zh": {
+      "history": "从萨尔瓦多一侧的湖岸，能感受到这座与危地马拉共有的湖有多开阔。先看远山，再选岸边植被做前景。",
+      "route": [
+        "从梅塔潘出发前确定一个具体湖岸入口",
+        "到入口后沿公共区步行",
+        "回到原入口，再决定要不要去另一段湖岸"
+      ],
+      "note": "行程较短时，选一处湖岸停留最方便，不必绕整座湖。"
+    }
+  },
+  "metapan": {
+    "management": "DIO-SA",
+    "es": {
+      "history": "San Pedro Apóstol está declarado monumento nacional. Mira las molduras de la portada y la proporción entre el cuerpo central y las torres, rasgos que distinguen su fachada histórica.",
+      "route": [
+        "Llega al centro de Metapán y ve a la iglesia",
+        "Aléjate para encuadrar las torres",
+        "Acércate a la portada y consulta el acceso al interior"
+      ],
+      "note": "Combina la iglesia con una vuelta corta por el centro. Güija y Montecristo requieren otro traslado."
+    },
+    "en": {
+      "history": "San Pedro Apóstol is a national monument. Look at the doorway moulding and the proportions of the central façade and its two towers.",
+      "route": [
+        "Reach central Metapán and walk to the church",
+        "Stand back to frame the towers",
+        "Approach the doorway and ask about interior access"
+      ],
+      "note": "Pair the church with a short walk through town. Güija and Montecristo need separate transport."
+    },
+    "zh": {
+      "history": "圣伯多禄教堂列为国家级古迹。可留意门廊线脚，以及中央立面与双塔之间的比例。",
+      "route": [
+        "到梅塔潘镇中心步行去教堂",
+        "退远拍双塔",
+        "走近门廊再问能否入内"
+      ],
+      "note": "教堂可与镇中心短程步行搭配。圭哈湖与蒙特克里斯托都需要另安排交通。"
+    }
+  }
+}

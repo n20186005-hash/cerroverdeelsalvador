@@ -6,6 +6,7 @@ import { site } from '@/config/site';
 import type { PlaceLocale, PlaceSlug } from '@/lib/places';
 import { allPlaceSlugs, directoryPath, guideLocales, guidePlace } from '@/lib/place-guide';
 import { placeLabels, regionalAdvice } from '@/lib/place-labels';
+import { westernVisit, westernVisitLabels } from '@/lib/western-visit';
 
 type Params = Promise<{ locale: string; slug: string }>;
 
@@ -44,6 +45,9 @@ export default async function PlacePage({ params }: { params: Params }) {
   const { place, language } = getPlace(locale, slug);
   setRequestLocale(locale);
   const l = placeLabels[language];
+  const visit = westernVisit(slug, language);
+  const visitLabels = westernVisitLabels[language];
+  const mapLabel = visit ? `${l.map} · ${place.name}` : l.map;
   const related: Record<PlaceSlug, PlaceSlug> = {tazumal:'casa-blanca', 'casa-blanca':'tazumal', sihuatehuacan:'atecozol', atecozol:'sihuatehuacan', 'joya-de-ceren':'san-andres', 'san-andres':'joya-de-ceren', 'museo-regional-occidente':'montecristo', montecristo:'museo-regional-occidente', 'teatro-nacional-santa-ana':'cihuatan', cihuatan:'teatro-nacional-santa-ana', balboa:'apulo', apulo:'balboa', amapulapa:'apastepeque', apastepeque:'amapulapa', muna:'marte', marte:'muna', ichanmichen:'los-chorros', 'los-chorros':'ichanmichen', 'puerta-del-diablo':'walter-thilo-deininger', 'walter-thilo-deininger':'puerta-del-diablo', 'agua-fria':'altos-de-la-cueva', 'altos-de-la-cueva':'agua-fria', 'saburo-hirao':'costa-del-sol', 'costa-del-sol':'saburo-hirao', 'el-boqueron':'el-imposible', 'el-imposible':'el-boqueron', 'parque-infantil':'muelle-turistico-la-libertad', 'muelle-turistico-la-libertad':'parque-infantil', 'museo-regional-oriente':'museo-regional-occidente'};
   const regionalLinks: Record<string, string> = {
     'santa-ana-volcan': 'lago-coatepeque', 'izalco-volcan': 'santa-ana-volcan',
@@ -117,13 +121,19 @@ export default async function PlacePage({ params }: { params: Params }) {
         </nav>
         <h1 className="font-display text-4xl sm:text-5xl font-semibold mt-8 mb-4">{place.name}</h1>
         {legacy && <p className="text-xl mb-6" style={{ color: 'var(--text-secondary)' }}>{legacy.summary}</p>}
-        <a className="inline-block underline mb-6" href={place.map}>{l.map} ↗</a>
+        <a className="inline-block underline mb-6" href={place.map}>{mapLabel} ↗</a>
         <p className="text-lg leading-relaxed">{place.intro}</p>
+
+        {visit && <section id="about" className="mt-8 rounded-xl border p-6" style={{ borderColor: 'var(--border-color)', background: 'var(--card-bg)' }}>
+          <h2 className="font-display text-2xl font-semibold mb-3">{visitLabels.about} · {place.name}</h2>
+          {visit.management && <p className="font-semibold leading-relaxed">{visit.management}</p>}
+          <p className="leading-relaxed mt-3">{visit.history}</p>
+        </section>}
 
         <section className="mt-8 rounded-xl border p-6" style={{ borderColor: 'var(--border-color)', background: 'var(--card-bg)' }}>
           <h2 className="font-display text-2xl font-semibold mb-3">{l.information}</h2>
           <dl className="space-y-4">
-            {place.operator && <div><dt className="font-semibold">{l.operator}</dt><dd>{place.operator}</dd></div>}
+            {!visit && place.operator && <div><dt className="font-semibold">{l.operator}</dt><dd>{place.operator}</dd></div>}
             <div>
               <dt className="font-semibold">{l.area}</dt>
               <dd>{place.area}, El Salvador</dd>
@@ -131,19 +141,21 @@ export default async function PlacePage({ params }: { params: Params }) {
           </dl>
         </section>
 
-        {place.photo && <figure className="mt-8">
+        {place.photo && [place.photo, ...(place.photo.additional ?? [])].map(photo => <figure className="mt-8" key={photo.src}>
           {/* A locally stored, attributed original or Wikimedia thumbnail. */}
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={place.photo.src} alt={place.name} className="w-full max-h-[34rem] object-contain rounded-xl" />
+          <img src={photo.src} alt={place.name} className="w-full max-h-[34rem] object-contain rounded-xl" />
           <figcaption className="text-sm mt-2" style={{ color: 'var(--text-secondary)' }}>
-            <a className="underline" href={place.photo.source}>{place.photo.credit}</a>
-            {place.photo.license && <> · {place.photo.licenseUrl ? <a className="underline" href={place.photo.licenseUrl}>{place.photo.license}</a> : place.photo.license}</>}
+            <a className="underline" href={photo.source}>{photo.credit}</a>
+            {photo.license && <> · {photo.licenseUrl ? <a className="underline" href={photo.licenseUrl}>{photo.license}</a> : photo.license}</>}
           </figcaption>
-        </figure>}
+        </figure>)}
 
-        {advice && <section className="mt-10">
-          <h2 className="font-display text-2xl font-semibold mb-3">{extras.carry}</h2>
-          <p className="leading-relaxed">{advice.carry}</p>
+        {visit && <section id="route" className="mt-10 scroll-mt-8">
+          <h2 className="font-display text-2xl font-semibold mb-3">{visitLabels.route}</h2>
+          <ol className="list-decimal pl-6 space-y-3 leading-relaxed">
+            {visit.route.map(step => <li key={step}>{step}</li>)}
+          </ol>
         </section>}
         {legacy && <>
           <section className="mt-10">
@@ -158,13 +170,13 @@ export default async function PlacePage({ params }: { params: Params }) {
         <section id="arrival" className="mt-10 scroll-mt-8">
           <h2 className="font-display text-2xl font-semibold mb-3">{l.access}</h2>
           <p className="leading-relaxed">{place.access}</p>
-          <a className="inline-block mt-4 underline" href={place.map}>{l.map} ↗</a>
+          <a className="inline-block mt-4 underline" href={place.map}>{mapLabel} ↗</a>
         </section>
         {legacy && <section className="mt-10">
           <h2 className="font-display text-2xl font-semibold mb-3">{l.tip}</h2>
           <p className="leading-relaxed">{legacy.tip}</p>
         </section>}
-        {'photoTip' in place && <section className="mt-10">
+        {'photoTip' in place && <section id="photo-tips" className="mt-10 scroll-mt-8">
           <h2 className="font-display text-2xl font-semibold mb-3">{l.photoTip}</h2>
           <p className="leading-relaxed">{place.photoTip}</p>
         </section>}
@@ -180,9 +192,12 @@ export default async function PlacePage({ params }: { params: Params }) {
           <h2 className="text-xl font-semibold mb-3">{l.sources}</h2>
           <ul className="space-y-2">{place.sources.map(([name, link]) => <li key={link}><a className="underline" href={link}>{name} ↗</a></li>)}</ul>
         </section>}
-        {advice && <section className="mt-10">
+        {advice && visit && <section className="mt-10">
           <h2 className="font-display text-2xl font-semibold mb-3">{extras.faq}</h2>
           <dl className="space-y-4">
+            <div><dt className="font-semibold">{visitLabels.note}</dt><dd>{visit.note}</dd></div>
+            <div><dt className="font-semibold">{visitLabels.prepare}</dt><dd>{advice.carry}</dd></div>
+            <div><dt className="font-semibold">{visitLabels.photography}</dt><dd><a className="underline" href="#photo-tips">{l.photoTip} ↑</a></dd></div>
             <div><dt className="font-semibold">{advice.question}</dt><dd>{advice.answer}</dd></div>
             <div><dt className="font-semibold">{extras.arrival}</dt><dd><a className="underline" href="#arrival">{l.access} ↓</a> · {place.area}</dd></div>
             {other && <div><dt className="font-semibold">{extras.next}</dt><dd><a className="underline" href={url(`${directoryPath}/${otherSlug}`)}>{other.name}</a></dd></div>}

@@ -6,7 +6,7 @@ export const guideLocales = ['es', 'en', 'zh'] as const;
 export const directoryPath = '/lugares';
 
 type Localized = Record<PlaceLocale, string>;
-type Photo = { src: string; credit: string; source: string; license?: string; licenseUrl?: string };
+type Photo = { src: string; credit: string; source: string; license?: string; licenseUrl?: string; additional?: Photo[] };
 type NewPlace = {
   area: string;
   group: number;

@@ -2,11 +2,15 @@
   "santa-ana-volcan": {
     "area": "Santa Ana",
     "group": 0,
-    "map": "https://www.google.com/maps/search/?api=1&query=Volc%C3%A1n+de+Santa+Ana+%28Ilamatepec%29%2C+Santa+Ana%2C+El+Salvador",
+    "map": "https://www.google.com/maps/search/?api=1&query=Volc%C3%A1n+de+Santa+Ana+Ilamatepec%2C+Santa+Ana%2C+El+Salvador",
     "sources": [
       [
         "ISTU",
         "https://istu.gob.sv/parques-naturales/parque-natural-cerro-verde/"
+      ],
+      [
+        "MARN",
+        "https://www.snet.gob.sv/ver/vulcanologia/monitoreo/main.php"
       ]
     ],
     "names": {
@@ -33,11 +37,15 @@
   "izalco-volcan": {
     "area": "Sonsonate",
     "group": 0,
-    "map": "https://www.google.com/maps/search/?api=1&query=Volc%C3%A1n+de+Izalco%2C+Sonsonate%2C+El+Salvador",
+    "map": "https://www.google.com/maps/search/?api=1&query=Volc%C3%A1n+de+Izalco%2C+Parque+Nacional+Los+Volcanes%2C+Sonsonate%2C+El+Salvador",
     "sources": [
       [
         "ISTU",
         "https://istu.gob.sv/parques-naturales/parque-natural-cerro-verde/"
+      ],
+      [
+        "MARN",
+        "https://www.snet.gob.sv/ver/vulcanologia/monitoreo/main.php"
       ]
     ],
     "names": {
@@ -69,6 +77,10 @@
       [
         "Wikipedia",
         "https://es.wikipedia.org/wiki/Lago_de_Coatepeque"
+      ],
+      [
+        "ASA",
+        "https://www.asa.gob.sv/"
       ]
     ],
     "names": {
@@ -100,6 +112,10 @@
       [
         "Wikipedia",
         "https://es.wikipedia.org/wiki/Catedral_de_Santa_Ana_%28El_Salvador%29"
+      ],
+      [
+        "ITCA-FEPADE",
+        "https://www.itca.edu.sv/wp-content/uploads/2021/02/09-Informe-Final-Santa-Ana-2017-Patrimonio.pdf#page=15"
       ]
     ],
     "names": {
@@ -131,6 +147,10 @@
       [
         "Wikipedia · Santa Ana",
         "https://es.wikipedia.org/wiki/Santa_Ana_(El_Salvador)"
+      ],
+      [
+        "ITCA-FEPADE",
+        "https://www.itca.edu.sv/wp-content/uploads/2021/02/09-Informe-Final-Santa-Ana-2017-Patrimonio.pdf#page=15"
       ]
     ],
     "names": {
@@ -162,6 +182,10 @@
       [
         "Wikipedia · Santa Ana",
         "https://es.wikipedia.org/wiki/Santa_Ana_(El_Salvador)"
+      ],
+      [
+        "ITCA-FEPADE",
+        "https://www.itca.edu.sv/wp-content/uploads/2021/02/09-Informe-Final-Santa-Ana-2017-Patrimonio.pdf#page=15"
       ]
     ],
     "names": {
@@ -193,6 +217,10 @@
       [
         "Wikipedia · Santa Ana",
         "https://es.wikipedia.org/wiki/Santa_Ana_(El_Salvador)"
+      ],
+      [
+        "ITCA-FEPADE",
+        "https://www.itca.edu.sv/wp-content/uploads/2021/02/09-Informe-Final-Santa-Ana-2017-Patrimonio.pdf#page=15"
       ]
     ],
     "names": {
@@ -219,8 +247,13 @@
   "laguna-cuscachapa": {
     "area": "Chalchuapa",
     "group": 1,
-    "map": "https://www.google.com/maps/search/?api=1&query=Laguna+de+Cuscachapa%2C+Chalchuapa%2C+El+Salvador",
-    "sources": [],
+    "map": "https://www.google.com/maps/search/?api=1&query=Laguna+Cuzcachapa%2C+Chalchuapa%2C+Santa+Ana%2C+El+Salvador",
+    "sources": [
+      [
+        "Diario Oficial",
+        "https://www.diariooficial.gob.sv/seleccion/27714#page=192"
+      ]
+    ],
     "names": {
       "es": "Laguna de Cuscachapa",
       "en": "Cuscachapa Lagoon",
@@ -245,11 +278,15 @@
   "iglesia-santiago-chalchuapa": {
     "area": "Chalchuapa",
     "group": 1,
-    "map": "https://www.google.com/maps/search/?api=1&query=Iglesia+Santiago+Ap%C3%B3stol+de+Chalchuapa%2C+Chalchuapa%2C+El+Salvador",
+    "map": "https://www.google.com/maps/search/?api=1&query=Parroquia+Santiago+Ap%C3%B3stol%2C+Barrio+Santa+Cruz%2C+Chalchuapa%2C+El+Salvador",
     "sources": [
       [
         "Wikipedia",
         "https://es.wikipedia.org/wiki/Chalchuapa"
+      ],
+      [
+        "Santiago Apóstol",
+        "https://proyectochalchuapa.wixsite.com/santiagoapostol/contact"
       ]
     ],
     "names": {
@@ -281,6 +318,10 @@
       [
         "El Salvador Travel · Apaneca",
         "https://www.elsalvador.travel/destination/apaneca/"
+      ],
+      [
+        "MARN",
+        "https://simacc.ambiente.gob.sv/storage/ecosistema_documentos/25/9m7MVNrhkNiYJVgAjVTHjTpjISIIwJ056DuZ2kUV.pdf#page=33"
       ]
     ],
     "names": {
@@ -312,6 +353,10 @@
       [
         "El Salvador Travel · Apaneca",
         "https://www.elsalvador.travel/destination/apaneca/"
+      ],
+      [
+        "MARN",
+        "https://simacc.ambiente.gob.sv/storage/ecosistema_documentos/25/9m7MVNrhkNiYJVgAjVTHjTpjISIIwJ056DuZ2kUV.pdf#page=33"
       ]
     ],
     "names": {
@@ -338,7 +383,7 @@
   "apaneca": {
     "area": "Apaneca",
     "group": 2,
-    "map": "https://www.google.com/maps/search/?api=1&query=Centro+de+Apaneca%2C+Apaneca%2C+El+Salvador",
+    "map": "https://www.google.com/maps/search/?api=1&query=Parque+Central+de+Apaneca%2C+Ahuachap%C3%A1n%2C+El+Salvador",
     "sources": [
       [
         "El Salvador Travel · Ruta de las Flores",
@@ -369,7 +414,7 @@
   "ataco": {
     "area": "Concepción de Ataco",
     "group": 2,
-    "map": "https://www.google.com/maps/search/?api=1&query=Centro+de+Concepci%C3%B3n+de+Ataco%2C+Concepci%C3%B3n+de+Ataco%2C+El+Salvador",
+    "map": "https://www.google.com/maps/search/?api=1&query=Parque+Central+de+Concepci%C3%B3n+de+Ataco%2C+Ahuachap%C3%A1n%2C+El+Salvador",
     "sources": [
       [
         "El Salvador Travel · Ruta de las Flores",
@@ -400,7 +445,7 @@
   "juayua": {
     "area": "Juayúa",
     "group": 2,
-    "map": "https://www.google.com/maps/search/?api=1&query=Centro+de+Juay%C3%BAa%2C+Juay%C3%BAa%2C+El+Salvador",
+    "map": "https://www.google.com/maps/search/?api=1&query=Parque+Central+de+Juay%C3%BAa%2C+Sonsonate%2C+El+Salvador",
     "sources": [
       [
         "El Salvador Travel · Ruta de las Flores",
@@ -462,7 +507,7 @@
   "salcoatitan": {
     "area": "Salcoatitán",
     "group": 2,
-    "map": "https://www.google.com/maps/search/?api=1&query=Centro+de+Salcoatit%C3%A1n%2C+Salcoatit%C3%A1n%2C+El+Salvador",
+    "map": "https://www.google.com/maps/search/?api=1&query=Parque+Central+de+Salcoatit%C3%A1n%2C+Sonsonate%2C+El+Salvador",
     "sources": [
       [
         "El Salvador Travel · Ruta de las Flores",
@@ -493,7 +538,7 @@
   "nahuizalco": {
     "area": "Nahuizalco",
     "group": 2,
-    "map": "https://www.google.com/maps/search/?api=1&query=Centro+de+Nahuizalco%2C+Nahuizalco%2C+El+Salvador",
+    "map": "https://www.google.com/maps/search/?api=1&query=Parque+Central+de+Nahuizalco%2C+Sonsonate%2C+El+Salvador",
     "sources": [
       [
         "El Salvador Travel · Ruta de las Flores",
@@ -529,6 +574,10 @@
       [
         "Wikipedia",
         "https://es.wikipedia.org/wiki/Ahuachap%C3%A1n"
+      ],
+      [
+        "Portal de Transparencia",
+        "https://www.transparencia.gob.sv/institutions/alc-ahuachapan"
       ]
     ],
     "names": {
@@ -587,7 +636,12 @@
     "area": "Ahuachapán",
     "group": 2,
     "map": "https://www.google.com/maps/search/?api=1&query=Laguna+El+Espino%2C+Ahuachap%C3%A1n%2C+El+Salvador",
-    "sources": [],
+    "sources": [
+      [
+        "Diario El Salvador",
+        "https://cms.diarioelsalvador.com/depais/buscan-preservar-la-laguna-el-espino-en-ahuachapan/715139"
+      ]
+    ],
     "names": {
       "es": "Laguna El Espino",
       "en": "El Espino Lagoon",
@@ -612,7 +666,7 @@
   "parque-central-izalco": {
     "area": "Izalco",
     "group": 3,
-    "map": "https://www.google.com/maps/search/?api=1&query=Centro+de+Izalco%2C+Izalco%2C+El+Salvador",
+    "map": "https://www.google.com/maps/search/?api=1&query=Parque+Central+de+Izalco%2C+Sonsonate%2C+El+Salvador",
     "sources": [
       [
         "Wikipedia",
@@ -767,7 +821,7 @@
   "museo-ferrocarril-sonsonate": {
     "area": "Sonsonate",
     "group": 3,
-    "map": "https://www.google.com/maps/search/?api=1&query=Museo+del+Ferrocarril+de+Sonsonate%2C+Sonsonate%2C+El+Salvador",
+    "map": "https://www.google.com/maps/search/?api=1&query=Museo+del+Ferrocarril+de+Sonsonate%2C+Barrio+El+%C3%81ngel%2C+Sonsonate%2C+El+Salvador",
     "sources": [
       [
         "El Salvador Travel · Sonsonate",
@@ -830,7 +884,12 @@
     "area": "Acajutla, Sonsonate",
     "group": 4,
     "map": "https://www.google.com/maps/search/?api=1&query=Playa+Metal%C3%ADo%2C+Acajutla%2C+Sonsonate%2C+El+Salvador",
-    "sources": [],
+    "sources": [
+      [
+        "El Salvador Travel",
+        "https://elsalvador.travel/esp/metalio/"
+      ]
+    ],
     "names": {
       "es": "Playa Metalío",
       "en": "Metalío Beach",
@@ -891,6 +950,10 @@
       [
         "Wikipedia",
         "https://es.wikipedia.org/wiki/Lago_de_G%C3%BCija"
+      ],
+      [
+        "MARN",
+        "https://simacc.ambiente.gob.sv/storage/ecosistema_documentos/26/KgDCBD9eeRBi8JYSE96mQnM9Aa1wuZzxdX5YTVnR.pdf#page=16"
       ]
     ],
     "names": {
@@ -917,11 +980,15 @@
   "metapan": {
     "area": "Metapán, Santa Ana",
     "group": 4,
-    "map": "https://www.google.com/maps/search/?api=1&query=Iglesia+de+San+Pedro+Ap%C3%B3stol+de+Metap%C3%A1n%2C+Metap%C3%A1n%2C+Santa+Ana%2C+El+Salvador",
+    "map": "https://www.google.com/maps/search/?api=1&query=Iglesia+San+Pedro+Ap%C3%B3stol%2C+Metap%C3%A1n%2C+Santa+Ana%2C+El+Salvador",
     "sources": [
       [
         "Wikipedia",
         "https://es.wikipedia.org/wiki/Metap%C3%A1n"
+      ],
+      [
+        "El Salvador Travel",
+        "https://www.elsalvador.travel/experience/metapan/"
       ]
     ],
     "names": {

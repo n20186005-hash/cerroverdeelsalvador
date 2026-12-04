@@ -153,9 +153,21 @@
     "src": "/gallery/places/ataco.jpg"
   },
   "playa-metalio": {
-    "source": "https://www.laprensagrafica.com/elsalvador/DOM-incumple-proyecto-en-playa-Metalio-20250709-0073.html",
-    "credit": "La Prensa Gráfica",
-    "src": "/gallery/places/playa-metalio.webp"
+    "src": "/gallery/places/playa-metalio-02.jpg",
+    "credit": "El Salvador Travel",
+    "source": "https://elsalvador.travel/esp/metalio/",
+    "additional": [
+      {
+        "src": "/gallery/places/playa-metalio-01.jpg",
+        "credit": "El Salvador Travel",
+        "source": "https://elsalvador.travel/esp/metalio/"
+      },
+      {
+        "source": "https://www.laprensagrafica.com/elsalvador/DOM-incumple-proyecto-en-playa-Metalio-20250709-0073.html",
+        "credit": "La Prensa Gráfica",
+        "src": "/gallery/places/playa-metalio.webp"
+      }
+    ]
   },
   "calvario-santa-ana": {
     "source": "https://periodicolavoz401572895.wordpress.com/2018/06/06/iglesia-el-calvario-de-santa-ana-una-joya-arquitectonica/",
