@@ -104,38 +104,6 @@ export default async function LocaleLayout({
     'es': 'es',
   };
 
-  /* ---------- 1. 结构化数据：TouristAttraction（实体绑定） ---------- */
-  const touristAttractionLd = {
-    '@context': 'https://schema.org',
-    '@type': 'TouristAttraction',
-    '@id': `${site.baseUrl}/#attraction`,
-    name: site.fullName,
-    alternateName: [
-      site.shortName,
-      site.fullNameZh,
-      `${site.city} ${site.fullName}`,
-    ],
-    description: `Comprehensive visitor guide to ${site.fullName} in ${site.city}, ${site.region}, ${site.country}. National park on an extinct volcano with cloud forest and viewpoints over ${site.landmark1} and ${site.landmark2}.`,
-    url: site.baseUrl,
-    image: [heroImageUrl],
-    isAccessibleForFree: false,
-    telephone: site.phone,
-    address: {
-      '@type': 'PostalAddress',
-      streetAddress: site.fullName,
-      addressLocality: site.city,
-      addressRegion: site.region,
-      addressCountry: site.countryCode,
-    },
-    geo: {
-      '@type': 'GeoCoordinates',
-      latitude: site.latitude,
-      longitude: site.longitude,
-    },
-    hasMap: site.mapsUrl,
-    sameAs: [site.mapsUrl, site.tourismUrl],
-  };
-
   return (
     <html lang={langMap[locale] || 'zh-CN'} suppressHydrationWarning>
       <head>
@@ -200,12 +168,6 @@ export default async function LocaleLayout({
           }}
         />
 
-        {/* 结构化数据：TouristAttraction
-            FAQPage 结构化数据由首页 FaqSection 与可见 FAQ 内容一同输出 */}
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(touristAttractionLd) }}
-        />
       </head>
       <body className="min-h-screen">
         <NextIntlClientProvider messages={messages}>

@@ -2,38 +2,207 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { setRequestLocale } from 'next-intl/server';
 import Footer from '@/components/Footer';
-import { places, type PlaceLocale, type PlaceSlug } from '@/lib/places';
+import { site } from '@/config/site';
+import type { PlaceLocale, PlaceSlug } from '@/lib/places';
+import { allPlaceSlugs, directoryPath, guideLocales, guidePlace } from '@/lib/place-guide';
+import { placeLabels, regionalAdvice } from '@/lib/place-labels';
 
-const labels = {
-  es: {back:'Volver a Cerro Verde', explore:'Qué descubrir', plan:'Planifica la visita', access:'Cómo llegar', tip:'Consejos para la visita', map:'Ver mapa del lugar', sources:'Fuentes oficiales', checked:'Información consultada: 29 de noviembre de 2026. Los horarios y servicios pueden cambiar.', other:'Otra visita en la región', language:'Idioma'},
-  en: {back:'Back to Cerro Verde', explore:'What to discover', plan:'Plan your visit', access:'Getting there', tip:'Visitor tips', map:'View place map', sources:'Official sources', checked:'Information checked: 29 November 2026. Hours and services can change.', other:'Another regional visit', language:'Language'},
-  zh: {back:'返回绿山指南', explore:'探索亮点', plan:'规划行程', access:'如何前往', tip:'参观建议', map:'查看此地点地图', sources:'官方资料', checked:'资料核对日期：2026 年 11 月 29 日。开放时间和服务可能变化。', other:'附近另一处目的地', language:'语言'},
-} as const;
-const base='https://cerroverdeelsalvador.com';
-type Params = Promise<{locale:string; slug:string}>;
-function getPlace(locale:string, slug:string) {
-  if (!Object.hasOwn(labels, locale) || !Object.hasOwn(places, slug)) notFound();
-  return {locale:locale as PlaceLocale, slug:slug as PlaceSlug, place:places[slug as PlaceSlug]};
+type Params = Promise<{ locale: string; slug: string }>;
+
+function getPlace(locale: string, slug: string) {
+  if (!Object.hasOwn(placeLabels, locale)) notFound();
+  const language = locale as PlaceLocale;
+  const place = guidePlace(slug, language);
+  if (!place) notFound();
+  return { place, language };
 }
-export function generateStaticParams() { return Object.keys(places).map(slug => ({slug})); }
-export async function generateMetadata({params}:{params:Params}):Promise<Metadata> {
-  const {locale,slug}=await params; const p=getPlace(locale,slug); const c=p.place[p.locale];
-  const url=(l:string)=>`${base}/${l}/lugares/${slug}`;
-  return {title:`${c.name} | Cerro Verde`, description:c.intro, alternates:{canonical:url(locale),languages:{es:url('es'),en:url('en'),zh:url('zh'),'x-default':url('es')}}, openGraph:{title:c.name,description:c.intro,url:url(locale),type:'article'}, twitter:{card:'summary',title:c.name,description:c.intro}};
+
+export function generateStaticParams() {
+  return allPlaceSlugs.map(slug => ({ slug }));
 }
-export default async function PlacePage({params}:{params:Params}) {
-  const {locale,slug}=await params; const p=getPlace(locale,slug); setRequestLocale(locale);
-  const c=p.place[p.locale], l=labels[p.locale];
+
+export async function generateMetadata({ params }: { params: Params }): Promise<Metadata> {
+  const { locale, slug } = await params;
+  const { place } = getPlace(locale, slug);
+  const url = (language: string) => `${site.baseUrl}/${language}${directoryPath}/${slug}`;
+  const title = `${place.name} | Cerro Verde`;
+  const images = place.photo ? [{ url: `${site.baseUrl}${place.photo.src}`, alt: place.name }] : undefined;
+  return {
+    title,
+    description: place.intro,
+    alternates: {
+      canonical: url(locale),
+      languages: { ...Object.fromEntries(guideLocales.map(language => [language, url(language)])), 'x-default': url('es') },
+    },
+    openGraph: { title, description: place.intro, url: url(locale), type: 'article', images },
+    twitter: { card: images ? 'summary_large_image' : 'summary', title, description: place.intro, images },
+  };
+}
+
+export default async function PlacePage({ params }: { params: Params }) {
+  const { locale, slug } = await params;
+  const { place, language } = getPlace(locale, slug);
+  setRequestLocale(locale);
+  const l = placeLabels[language];
   const related: Record<PlaceSlug, PlaceSlug> = {tazumal:'casa-blanca', 'casa-blanca':'tazumal', sihuatehuacan:'atecozol', atecozol:'sihuatehuacan', 'joya-de-ceren':'san-andres', 'san-andres':'joya-de-ceren', 'museo-regional-occidente':'montecristo', montecristo:'museo-regional-occidente', 'teatro-nacional-santa-ana':'cihuatan', cihuatan:'teatro-nacional-santa-ana', balboa:'apulo', apulo:'balboa', amapulapa:'apastepeque', apastepeque:'amapulapa', muna:'marte', marte:'muna', ichanmichen:'los-chorros', 'los-chorros':'ichanmichen', 'puerta-del-diablo':'walter-thilo-deininger', 'walter-thilo-deininger':'puerta-del-diablo', 'agua-fria':'altos-de-la-cueva', 'altos-de-la-cueva':'agua-fria', 'saburo-hirao':'costa-del-sol', 'costa-del-sol':'saburo-hirao', 'el-boqueron':'el-imposible', 'el-imposible':'el-boqueron', 'parque-infantil':'muelle-turistico-la-libertad', 'muelle-turistico-la-libertad':'parque-infantil', 'museo-regional-oriente':'museo-regional-occidente'};
-  const other=related[p.slug];
-  return <><header style={{background:"var(--bg-secondary)",color:"var(--text-primary)"}} className="px-4 py-5"><div className="max-w-4xl mx-auto"><a href={`/${locale}`} className="font-display font-semibold">Parque Natural Cerro Verde</a></div></header><main className="section-padding"><article className="max-w-4xl mx-auto" style={{color:'var(--text-primary)'}}>
-    <a className="underline" href={`/${locale}`}>← {l.back}</a>
-    <h1 className="font-display text-4xl sm:text-5xl font-semibold mt-8 mb-4">{c.name}</h1>
-    <p className="text-xl mb-8" style={{color:'var(--text-secondary)'}}>{c.summary}</p>
-    <p className="text-lg leading-relaxed">{c.intro}</p>
-    {([[l.explore,c.experience],[l.plan,c.plan],[l.access,c.access],[l.tip,c.tip]] as const).map(([heading,body])=><section key={heading} className="mt-10"><h2 className="font-display text-2xl font-semibold mb-3">{heading}</h2><p className="leading-relaxed" style={{color:'var(--text-secondary)'}}>{body}</p>{heading===l.access && <a className="inline-block mt-4 underline" href={p.place.map}>{l.map} ↗</a>}</section>)}
-    <section className="mt-10 border-t pt-6" style={{borderColor:'var(--border-color)'}}><h2 className="text-xl font-semibold mb-3">{l.sources}</h2><ul className="space-y-2">{p.place.sources.map(([name,url])=><li key={url}><a className="underline" href={url}>{name} ↗</a></li>)}</ul><p className="text-sm mt-4" style={{color:'var(--text-muted)'}}>{l.checked}</p></section>
-    <p className="mt-8">{l.other}: <a className="underline" href={`/${locale}/lugares/${other}`}>{places[other][p.locale].name}</a></p>
-    <nav aria-label={l.language} className="mt-6 flex gap-4"><a href={`/es/lugares/${slug}`}>Español</a><a href={`/en/lugares/${slug}`}>English</a><a href={`/zh/lugares/${slug}`}>中文</a></nav>
-  </article></main>{p.slug==='tazumal' && ['es','en','zh'].includes(locale) && <aside data-tazumal-companion className="max-w-4xl mx-auto px-6 pb-12" style={{color:'var(--text-primary)'}}><a className="underline underline-offset-4" href={`/${locale}/guias/tazumal-arquitectura-museo`}>{({es:'Entender Tazumal: arquitectura y Museo Stanley H. Boggs',en:'Understand Tazumal: architecture and the Stanley H. Boggs Museum',zh:'看懂塔苏马尔：遗址建筑与博格斯博物馆'} as const)[p.locale]}</a></aside>}<Footer/></>;
+  const regionalLinks: Record<string, string> = {
+    'santa-ana-volcan': 'lago-coatepeque', 'izalco-volcan': 'santa-ana-volcan',
+    'lago-coatepeque': 'santa-ana-volcan',
+    'iglesia-santiago-chalchuapa': 'tazumal', 'laguna-cuscachapa': 'casa-blanca',
+    'catedral-santa-ana': 'teatro-nacional-santa-ana',
+    'parque-libertad-santa-ana': 'catedral-santa-ana',
+    'palacio-municipal-santa-ana': 'parque-libertad-santa-ana',
+    'calvario-santa-ana': 'catedral-santa-ana',
+    'laguna-verde-apaneca': 'apaneca', 'laguna-las-ninfas': 'laguna-verde-apaneca',
+    apaneca: 'laguna-verde-apaneca', ataco: 'apaneca',
+    juayua: 'chorros-calera', 'chorros-calera': 'juayua',
+    salcoatitan: 'juayua', nahuizalco: 'salcoatitan',
+    ahuachapan: 'termales-santa-teresa', 'laguna-el-espino': 'ahuachapan', 'termales-santa-teresa': 'ahuachapan',
+    'parque-central-izalco': 'iglesia-asuncion-izalco',
+    'iglesia-asuncion-izalco': 'iglesia-dolores-izalco', 'iglesia-dolores-izalco': 'parque-central-izalco',
+    'catedral-sonsonate': 'parque-central-sonsonate',
+    'parque-central-sonsonate': 'museo-ferrocarril-sonsonate',
+    'museo-ferrocarril-sonsonate': 'catedral-sonsonate',
+    'barra-santiago': 'playa-metalio', 'playa-metalio': 'playa-los-cobanos', 'playa-los-cobanos': 'playa-metalio',
+    'lago-guija': 'metapan', metapan: 'montecristo',
+  };
+  const otherSlug = related[slug as PlaceSlug] ?? regionalLinks[slug];
+  const other = otherSlug && guidePlace(otherSlug, language);
+  const url = (path: string) => `/${locale}${path}`;
+  const legacy = 'summary' in place ? place : undefined;
+  const advice = 'group' in place && place.group !== undefined ? regionalAdvice[language][place.group] : undefined;
+  const extras = {
+    es: { faq: 'Preguntas frecuentes', stay: 'Dónde alojarse', carry: 'Qué llevar y preparar', arrival: '¿Dónde empiezo la visita?', next: '¿Qué otra parada queda en la misma región?' },
+    en: { faq: 'Frequently asked questions', stay: 'Where to stay', carry: 'What to bring and prepare', arrival: 'Where should I start the visit?', next: 'What other stop is in the same region?' },
+    zh: { faq: '常见问题', stay: '住宿建议', carry: '出发前的准备', arrival: '从哪里开始游览？', next: '同一区域还可以去哪一站？' },
+  }[language];
+
+  const canonical = `${site.baseUrl}${url(`${directoryPath}/${slug}`)}`;
+  const structuredData = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'TouristAttraction',
+        '@id': `${canonical}#attraction`,
+        name: place.name,
+        description: place.intro,
+        url: canonical,
+        hasMap: place.map,
+        address: place.area,
+        image: place.photo ? `${site.baseUrl}${place.photo.src}` : undefined,
+      },
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: site.fullName, item: `${site.baseUrl}${url('')}` },
+          { '@type': 'ListItem', position: 2, name: l.directory, item: `${site.baseUrl}${url(directoryPath)}` },
+          { '@type': 'ListItem', position: 3, name: place.name, item: canonical },
+        ],
+      },
+    ],
+  };
+
+  return <>
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData).replace(/</g, '\\u003c') }} />
+    <header style={{ background: 'var(--bg-secondary)', color: 'var(--text-primary)' }} className="px-4 py-5">
+      <div className="max-w-4xl mx-auto">
+        <a href={url('')} className="font-display font-semibold">Parque Natural Cerro Verde</a>
+      </div>
+    </header>
+    <main className="section-padding">
+      <article className="max-w-4xl mx-auto" style={{ color: 'var(--text-primary)' }}>
+        <nav className="flex flex-wrap gap-4">
+          <a className="underline" href={url('')}>← {l.back}</a>
+          <a className="underline" href={url(directoryPath)}>{l.directory}</a>
+        </nav>
+        <h1 className="font-display text-4xl sm:text-5xl font-semibold mt-8 mb-4">{place.name}</h1>
+        {legacy && <p className="text-xl mb-6" style={{ color: 'var(--text-secondary)' }}>{legacy.summary}</p>}
+        <a className="inline-block underline mb-6" href={place.map}>{l.map} ↗</a>
+        <p className="text-lg leading-relaxed">{place.intro}</p>
+
+        <section className="mt-8 rounded-xl border p-6" style={{ borderColor: 'var(--border-color)', background: 'var(--card-bg)' }}>
+          <h2 className="font-display text-2xl font-semibold mb-3">{l.information}</h2>
+          <dl className="space-y-4">
+            {place.operator && <div><dt className="font-semibold">{l.operator}</dt><dd>{place.operator}</dd></div>}
+            <div>
+              <dt className="font-semibold">{l.area}</dt>
+              <dd>{place.area}, El Salvador</dd>
+            </div>
+          </dl>
+        </section>
+
+        {place.photo && <figure className="mt-8">
+          {/* A locally stored, attributed original or Wikimedia thumbnail. */}
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={place.photo.src} alt={place.name} className="w-full max-h-[34rem] object-contain rounded-xl" />
+          <figcaption className="text-sm mt-2" style={{ color: 'var(--text-secondary)' }}>
+            <a className="underline" href={place.photo.source}>{place.photo.credit}</a>
+            {place.photo.license && <> · {place.photo.licenseUrl ? <a className="underline" href={place.photo.licenseUrl}>{place.photo.license}</a> : place.photo.license}</>}
+          </figcaption>
+        </figure>}
+
+        {advice && <section className="mt-10">
+          <h2 className="font-display text-2xl font-semibold mb-3">{extras.carry}</h2>
+          <p className="leading-relaxed">{advice.carry}</p>
+        </section>}
+        {legacy && <>
+          <section className="mt-10">
+            <h2 className="font-display text-2xl font-semibold mb-3">{l.explore}</h2>
+            <p className="leading-relaxed">{legacy.experience}</p>
+          </section>
+          <section className="mt-10">
+            <h2 className="font-display text-2xl font-semibold mb-3">{l.plan}</h2>
+            <p className="leading-relaxed">{legacy.plan}</p>
+          </section>
+        </>}
+        <section id="arrival" className="mt-10 scroll-mt-8">
+          <h2 className="font-display text-2xl font-semibold mb-3">{l.access}</h2>
+          <p className="leading-relaxed">{place.access}</p>
+          <a className="inline-block mt-4 underline" href={place.map}>{l.map} ↗</a>
+        </section>
+        {legacy && <section className="mt-10">
+          <h2 className="font-display text-2xl font-semibold mb-3">{l.tip}</h2>
+          <p className="leading-relaxed">{legacy.tip}</p>
+        </section>}
+        {'photoTip' in place && <section className="mt-10">
+          <h2 className="font-display text-2xl font-semibold mb-3">{l.photoTip}</h2>
+          <p className="leading-relaxed">{place.photoTip}</p>
+        </section>}
+        {advice && <section className="mt-10">
+          <h2 className="font-display text-2xl font-semibold mb-3">{extras.stay}</h2>
+          <p className="leading-relaxed">{advice.stay}</p>
+        </section>}
+        <section className="mt-10">
+          <h2 className="font-display text-2xl font-semibold mb-3">{l.reviews}</h2>
+          <a className="underline" href={place.map}>{l.googleReviews} ↗</a>
+        </section>
+        {place.sources.length > 0 && <section className="mt-10 border-t pt-6" style={{ borderColor: 'var(--border-color)' }}>
+          <h2 className="text-xl font-semibold mb-3">{l.sources}</h2>
+          <ul className="space-y-2">{place.sources.map(([name, link]) => <li key={link}><a className="underline" href={link}>{name} ↗</a></li>)}</ul>
+        </section>}
+        {advice && <section className="mt-10">
+          <h2 className="font-display text-2xl font-semibold mb-3">{extras.faq}</h2>
+          <dl className="space-y-4">
+            <div><dt className="font-semibold">{advice.question}</dt><dd>{advice.answer}</dd></div>
+            <div><dt className="font-semibold">{extras.arrival}</dt><dd><a className="underline" href="#arrival">{l.access} ↓</a> · {place.area}</dd></div>
+            {other && <div><dt className="font-semibold">{extras.next}</dt><dd><a className="underline" href={url(`${directoryPath}/${otherSlug}`)}>{other.name}</a></dd></div>}
+          </dl>
+        </section>}
+        {other && !advice && <p className="mt-8">{l.other} · <a className="underline" href={url(`${directoryPath}/${otherSlug}`)}>{other.name}</a></p>}
+        <nav aria-label={l.language} className="mt-6 flex gap-4">
+          <a href={`/es${directoryPath}/${slug}`} hrefLang="es">Español</a>
+          <a href={`/en${directoryPath}/${slug}`} hrefLang="en">English</a>
+          <a href={`/zh${directoryPath}/${slug}`} hrefLang="zh">中文</a>
+        </nav>
+      </article>
+    </main>
+    {slug === 'tazumal' && <aside data-tazumal-companion className="max-w-4xl mx-auto px-6 pb-12" style={{ color: 'var(--text-primary)' }}>
+      <a className="underline underline-offset-4" href={url('/guias/tazumal-arquitectura-museo')}>{({
+        es: 'Entender Tazumal: arquitectura y Museo Stanley H. Boggs',
+        en: 'Understand Tazumal: architecture and the Stanley H. Boggs Museum',
+        zh: '看懂塔苏马尔：遗址建筑与博格斯博物馆',
+      })[language]}</a>
+    </aside>}
+    <Footer />
+  </>;
 }

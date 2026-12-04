@@ -1,0 +1,948 @@
+{
+  "santa-ana-volcan": {
+    "area": "Santa Ana",
+    "group": 0,
+    "map": "https://www.google.com/maps/search/?api=1&query=Volc%C3%A1n+de+Santa+Ana+%28Ilamatepec%29%2C+Santa+Ana%2C+El+Salvador",
+    "sources": [
+      [
+        "ISTU",
+        "https://istu.gob.sv/parques-naturales/parque-natural-cerro-verde/"
+      ]
+    ],
+    "names": {
+      "es": "Volcán de Santa Ana (Ilamatepec)",
+      "en": "Santa Ana Volcano (Ilamatepec)",
+      "zh": "圣安娜火山（伊拉马特佩克）"
+    },
+    "intro": {
+      "es": "El cráter del Ilamatepec encierra una laguna y se eleva a 2.381 metros sobre el nivel del mar.",
+      "en": "Ilamatepec rises to 2,381 metres, with a lake inside its crater.",
+      "zh": "伊拉马特佩克海拔 2,381 米，火山口内有一座湖。"
+    },
+    "access": {
+      "es": "Pregunta en Cerro Verde por la salida guiada; reserva la mañana para el ascenso y el regreso.",
+      "en": "Ask at Cerro Verde about guided departures and set aside the morning for the hike and return.",
+      "zh": "到绿山后先问当天导览出发安排，把上午留给登山和返程。"
+    },
+    "photoTip": {
+      "es": "Fotografía la laguna desde el sendero autorizado del borde.",
+      "en": "Photograph the lake from the authorized rim trail.",
+      "zh": "在火山口获准通行的步道上拍摄湖面。"
+    }
+  },
+  "izalco-volcan": {
+    "area": "Sonsonate",
+    "group": 0,
+    "map": "https://www.google.com/maps/search/?api=1&query=Volc%C3%A1n+de+Izalco%2C+Sonsonate%2C+El+Salvador",
+    "sources": [
+      [
+        "ISTU",
+        "https://istu.gob.sv/parques-naturales/parque-natural-cerro-verde/"
+      ]
+    ],
+    "names": {
+      "es": "Volcán de Izalco",
+      "en": "Izalco Volcano",
+      "zh": "伊萨尔科火山"
+    },
+    "intro": {
+      "es": "El cono oscuro del Izalco contrasta con el bosque nuboso de Cerro Verde; el descenso inicial se desanda al regreso.",
+      "en": "Izalco’s dark cone contrasts with Cerro Verde’s cloud forest. The initial descent becomes a climb on the way back.",
+      "zh": "伊萨尔科深色的火山锥与绿山云雾林形成对比。出发时下坡的路，返程要重新爬上去。"
+    },
+    "access": {
+      "es": "Consulta en Cerro Verde la excursión guiada al Izalco y deja margen para la subida de vuelta.",
+      "en": "Ask at Cerro Verde about the guided Izalco hike and allow time for the return climb.",
+      "zh": "在绿山咨询伊萨尔科导览，为返程上坡留足时间。"
+    },
+    "photoTip": {
+      "es": "Enmarca el cono completo desde el mirador de Cerro Verde antes de bajar.",
+      "en": "Frame the full cone from the Cerro Verde viewpoint before descending.",
+      "zh": "下山前可从绿山观景台拍下完整的火山锥。"
+    }
+  },
+  "lago-coatepeque": {
+    "area": "Santa Ana",
+    "group": 0,
+    "map": "https://www.google.com/maps/search/?api=1&query=Lago+de+Coatepeque%2C+Santa+Ana%2C+El+Salvador",
+    "sources": [
+      [
+        "Wikipedia",
+        "https://es.wikipedia.org/wiki/Lago_de_Coatepeque"
+      ]
+    ],
+    "names": {
+      "es": "Lago de Coatepeque",
+      "en": "Lake Coatepeque",
+      "zh": "科阿特佩克湖"
+    },
+    "intro": {
+      "es": "Las laderas de la caldera rodean este lago; una parada en altura y otra en la ribera muestran paisajes distintos.",
+      "en": "Caldera slopes surround the lake. A stop above it and a visit to the shore offer different views.",
+      "zh": "火山口的山坡环绕湖面，从高处和湖岸看去是两种景致。"
+    },
+    "access": {
+      "es": "Elige primero un mirador o un establecimiento ribereño con acceso público y navega al acceso concreto.",
+      "en": "Choose a viewpoint or a lakeside venue open to visitors and navigate to that particular entrance.",
+      "zh": "先选观景台或对游客开放的湖畔设施，再导航到具体入口。"
+    },
+    "photoTip": {
+      "es": "Busca una vista elevada que incluya la ladera y la curva de la orilla.",
+      "en": "Look for a high viewpoint that takes in the slope and the curve of the shore.",
+      "zh": "找一处高地，把山坡和湖岸弧线一起拍进去。"
+    }
+  },
+  "catedral-santa-ana": {
+    "area": "Santa Ana",
+    "group": 1,
+    "map": "https://www.google.com/maps/search/?api=1&query=Catedral+de+Santa+Ana%2C+Santa+Ana%2C+El+Salvador",
+    "sources": [
+      [
+        "Wikipedia",
+        "https://es.wikipedia.org/wiki/Catedral_de_Santa_Ana_%28El_Salvador%29"
+      ]
+    ],
+    "names": {
+      "es": "Catedral de Santa Ana",
+      "en": "Santa Ana Cathedral",
+      "zh": "圣安娜大教堂"
+    },
+    "intro": {
+      "es": "Las dos torres y los arcos apuntados destacan en la fachada neogótica frente al Parque Libertad.",
+      "en": "Twin towers and pointed arches stand out on the neo-Gothic façade facing Parque Libertad.",
+      "zh": "面对自由公园的哥特复兴式立面，以双塔和尖拱最醒目。"
+    },
+    "access": {
+      "es": "Empieza en la plaza y acerca la visita interior a los horarios publicados por la parroquia.",
+      "en": "Start in the square and consult the parish schedule for an interior visit.",
+      "zh": "先从广场看外观，入内参观前查看堂区时刻表。"
+    },
+    "photoTip": {
+      "es": "Desde el lado opuesto de la plaza caben las dos torres en una toma vertical.",
+      "en": "From across the square, fit both towers into a vertical frame.",
+      "zh": "退到广场对面，竖拍可以把双塔一同收入画面。"
+    }
+  },
+  "parque-libertad-santa-ana": {
+    "area": "Santa Ana",
+    "group": 1,
+    "map": "https://www.google.com/maps/search/?api=1&query=Parque+Libertad%2C+Santa+Ana%2C+El+Salvador",
+    "sources": [
+      [
+        "Wikipedia · Santa Ana",
+        "https://es.wikipedia.org/wiki/Santa_Ana_(El_Salvador)"
+      ]
+    ],
+    "names": {
+      "es": "Parque Libertad",
+      "en": "Parque Libertad, Santa Ana",
+      "zh": "圣安娜自由公园"
+    },
+    "intro": {
+      "es": "La plaza reúne las fachadas de la catedral, el teatro y la alcaldía en una caminata corta por el centro.",
+      "en": "The cathedral, theatre and city hall façades come together on a short walk around this downtown square.",
+      "zh": "沿市中心广场走一小圈，就能看到教堂、剧院和市政厅三座建筑的立面。"
+    },
+    "access": {
+      "es": "Llega al centro de Santa Ana y recorre los cuatro costados de la plaza antes de elegir un interior.",
+      "en": "Head to downtown Santa Ana and walk the four sides of the square before choosing a building to visit.",
+      "zh": "抵达圣安娜市中心后，先沿广场四边走一圈，再选一座建筑入内参观。"
+    },
+    "photoTip": {
+      "es": "En una esquina del parque puedes componer con dos edificios y los árboles de la plaza.",
+      "en": "From a corner, compose a photo with two buildings and the square’s trees.",
+      "zh": "在广场角落取景，可把两座建筑和广场树木放进同一画面。"
+    }
+  },
+  "palacio-municipal-santa-ana": {
+    "area": "Santa Ana",
+    "group": 1,
+    "map": "https://www.google.com/maps/search/?api=1&query=Palacio+Municipal+de+Santa+Ana%2C+Santa+Ana%2C+El+Salvador",
+    "sources": [
+      [
+        "Wikipedia · Santa Ana",
+        "https://es.wikipedia.org/wiki/Santa_Ana_(El_Salvador)"
+      ]
+    ],
+    "names": {
+      "es": "Palacio Municipal de Santa Ana",
+      "en": "Santa Ana City Hall",
+      "zh": "圣安娜市政厅"
+    },
+    "intro": {
+      "es": "La fachada municipal forma parte del conjunto histórico que rodea el Parque Libertad.",
+      "en": "The city hall façade forms part of the historic ensemble around Parque Libertad.",
+      "zh": "市政厅外立面是自由公园四周历史建筑群的一部分。"
+    },
+    "access": {
+      "es": "Mira el edificio desde la plaza y pregunta en el acceso si hay espacios abiertos al público ese día.",
+      "en": "View the building from the square and ask at the entrance which areas are open to visitors that day.",
+      "zh": "先站在广场上看建筑，再到入口询问当天对游客开放的区域。"
+    },
+    "photoTip": {
+      "es": "Encuadra de frente la secuencia de arcos para mostrar el ritmo de la fachada.",
+      "en": "Frame the row of arches head-on to show the rhythm of the façade.",
+      "zh": "正面拍一排拱券，可以清楚呈现立面的节奏。"
+    }
+  },
+  "calvario-santa-ana": {
+    "area": "Santa Ana",
+    "group": 1,
+    "map": "https://www.google.com/maps/search/?api=1&query=Iglesia+El+Calvario+de+Santa+Ana%2C+Santa+Ana%2C+El+Salvador",
+    "sources": [
+      [
+        "Wikipedia · Santa Ana",
+        "https://es.wikipedia.org/wiki/Santa_Ana_(El_Salvador)"
+      ]
+    ],
+    "names": {
+      "es": "Iglesia El Calvario de Santa Ana",
+      "en": "El Calvario Church, Santa Ana",
+      "zh": "圣安娜加尔瓦里奥教堂"
+    },
+    "intro": {
+      "es": "El Calvario permite continuar el paseo por la arquitectura religiosa de Santa Ana fuera del Parque Libertad.",
+      "en": "El Calvario extends a tour of Santa Ana’s religious architecture beyond Parque Libertad.",
+      "zh": "走出自由公园后，可到加尔瓦里奥教堂继续看圣安娜的宗教建筑。"
+    },
+    "access": {
+      "es": "Busca la iglesia en Santa Ana y reserva la visita interior para cuando el templo esté abierto fuera de las celebraciones.",
+      "en": "Find the church in Santa Ana and plan any interior visit for a time when it is open outside services.",
+      "zh": "导航至圣安娜的加尔瓦里奥教堂，在教堂开放且没有礼拜时入内。"
+    },
+    "photoTip": {
+      "es": "Observa el perfil de la iglesia desde la acera opuesta sin bloquear los accesos.",
+      "en": "See the church’s profile from the opposite sidewalk, keeping entrances clear.",
+      "zh": "在对面人行道上看整座教堂，避开出入口取景。"
+    }
+  },
+  "laguna-cuscachapa": {
+    "area": "Chalchuapa",
+    "group": 1,
+    "map": "https://www.google.com/maps/search/?api=1&query=Laguna+de+Cuscachapa%2C+Chalchuapa%2C+El+Salvador",
+    "sources": [],
+    "names": {
+      "es": "Laguna de Cuscachapa",
+      "en": "Cuscachapa Lagoon",
+      "zh": "库斯卡查帕潟湖"
+    },
+    "intro": {
+      "es": "La laguna añade una pausa junto al agua a un día de arqueología en Chalchuapa.",
+      "en": "The lagoon adds a break by the water to an archaeology day in Chalchuapa.",
+      "zh": "逛完查尔丘阿帕的考古遗址，可以到这座潟湖边休息。"
+    },
+    "access": {
+      "es": "Busca los accesos de la laguna en Chalchuapa y mantén el paseo en las zonas públicas.",
+      "en": "Look up lagoon access in Chalchuapa and stay in public areas during the walk.",
+      "zh": "查找查尔丘阿帕的潟湖入口，沿公共区域散步。"
+    },
+    "photoTip": {
+      "es": "Encuadra la vegetación de la orilla con el agua al fondo desde terreno firme.",
+      "en": "Frame shoreline vegetation against the water from firm ground.",
+      "zh": "从坚实地面取景，用岸边植被做前景、湖面做背景。"
+    }
+  },
+  "iglesia-santiago-chalchuapa": {
+    "area": "Chalchuapa",
+    "group": 1,
+    "map": "https://www.google.com/maps/search/?api=1&query=Iglesia+Santiago+Ap%C3%B3stol+de+Chalchuapa%2C+Chalchuapa%2C+El+Salvador",
+    "sources": [
+      [
+        "Wikipedia",
+        "https://es.wikipedia.org/wiki/Chalchuapa"
+      ]
+    ],
+    "names": {
+      "es": "Iglesia Santiago Apóstol de Chalchuapa",
+      "en": "Santiago Apóstol Church, Chalchuapa",
+      "zh": "查尔丘阿帕圣雅各教堂"
+    },
+    "intro": {
+      "es": "El templo del centro de Chalchuapa completa el recorrido por la ciudad después de Tazumal y Casa Blanca.",
+      "en": "The church in central Chalchuapa rounds out a town visit after Tazumal and Casa Blanca.",
+      "zh": "参观塔苏马尔和卡萨布兰卡后，可以走到镇中心看看这座教堂。"
+    },
+    "access": {
+      "es": "Dirígete al centro de Chalchuapa y dedica primero unos minutos a la fachada antes de preguntar por el acceso interior.",
+      "en": "Head to central Chalchuapa, spend a few minutes with the façade, then ask about entering.",
+      "zh": "前往查尔丘阿帕镇中心，先看几分钟外立面，再询问能否入内。"
+    },
+    "photoTip": {
+      "es": "Encuadra la fachada desde el espacio público frente al templo.",
+      "en": "Frame the façade from the public space in front of the church.",
+      "zh": "在教堂前的公共空间拍摄正立面。"
+    }
+  },
+  "laguna-verde-apaneca": {
+    "area": "Apaneca",
+    "group": 2,
+    "map": "https://www.google.com/maps/search/?api=1&query=Laguna+Verde+de+Apaneca%2C+Apaneca%2C+El+Salvador",
+    "sources": [
+      [
+        "El Salvador Travel · Apaneca",
+        "https://www.elsalvador.travel/destination/apaneca/"
+      ]
+    ],
+    "names": {
+      "es": "Laguna Verde de Apaneca",
+      "en": "Laguna Verde, Apaneca",
+      "zh": "阿帕内卡绿湖"
+    },
+    "intro": {
+      "es": "El agua de la laguna ocupa una depresión volcánica en las montañas de Apaneca.",
+      "en": "The lagoon fills a volcanic depression in the mountains above Apaneca.",
+      "zh": "绿湖坐落在阿帕内卡山区的火山洼地里。"
+    },
+    "access": {
+      "es": "Desde Apaneca pregunta por el estado del tramo de montaña antes de elegir entre subir a pie o contratar transporte local.",
+      "en": "Ask in Apaneca about the mountain road before choosing between walking uphill and arranging local transport.",
+      "zh": "先在阿帕内卡询问山路状况，再决定步行上山或安排当地交通。"
+    },
+    "photoTip": {
+      "es": "Fotografía desde una orilla accesible con vegetación en el primer plano.",
+      "en": "Shoot from an accessible stretch of shore with vegetation in the foreground.",
+      "zh": "在可通行的湖岸取景，把植被放在前景。"
+    }
+  },
+  "laguna-las-ninfas": {
+    "area": "Apaneca",
+    "group": 2,
+    "map": "https://www.google.com/maps/search/?api=1&query=Laguna+de+Las+Ninfas%2C+Apaneca%2C+El+Salvador",
+    "sources": [
+      [
+        "El Salvador Travel · Apaneca",
+        "https://www.elsalvador.travel/destination/apaneca/"
+      ]
+    ],
+    "names": {
+      "es": "Laguna de Las Ninfas",
+      "en": "Las Ninfas Lagoon",
+      "zh": "拉斯宁法斯湖"
+    },
+    "intro": {
+      "es": "En las montañas de Apaneca, esta laguna recibe su nombre de las plantas acuáticas y tiene un acceso distinto al de Laguna Verde.",
+      "en": "Named for its aquatic plants, this Apaneca mountain lagoon has its own approach separate from Laguna Verde.",
+      "zh": "这座阿帕内卡山间湖以水生植物得名，入口与绿湖不同。"
+    },
+    "access": {
+      "es": "Pide indicaciones para Las Ninfas en Apaneca antes de salir del casco urbano.",
+      "en": "Ask for Las Ninfas directions in Apaneca before leaving town.",
+      "zh": "离开阿帕内卡镇中心前，先问清拉斯宁法斯湖的走法。"
+    },
+    "photoTip": {
+      "es": "Observa las plantas desde los puntos de acceso de la orilla.",
+      "en": "Look for the plants from the established shoreline access points.",
+      "zh": "在湖岸可到达的位置观察水生植物。"
+    }
+  },
+  "apaneca": {
+    "area": "Apaneca",
+    "group": 2,
+    "map": "https://www.google.com/maps/search/?api=1&query=Centro+de+Apaneca%2C+Apaneca%2C+El+Salvador",
+    "sources": [
+      [
+        "El Salvador Travel · Ruta de las Flores",
+        "https://elsalvador.travel/esp/en/ruta-de-las-flores/"
+      ]
+    ],
+    "names": {
+      "es": "Centro de Apaneca",
+      "en": "Apaneca Town Centre",
+      "zh": "阿帕内卡镇中心"
+    },
+    "intro": {
+      "es": "Entre cerros y cafetales, el casco urbano de Apaneca es una base para las lagunas de la Ruta de las Flores.",
+      "en": "Framed by hills and coffee farms, central Apaneca is a base for the lakes of the Flower Route.",
+      "zh": "阿帕内卡镇中心被山丘和咖啡园环绕，适合作为探访花之路湖泊的起点。"
+    },
+    "access": {
+      "es": "Comienza por el parque y la iglesia del pueblo; organiza el trayecto a las lagunas como una salida aparte.",
+      "en": "Start at the town park and church, then arrange the lakes as a separate outing.",
+      "zh": "先逛镇上的公园和教堂，再单独安排前往山间湖泊的行程。"
+    },
+    "photoTip": {
+      "es": "Enmarca las calles en pendiente con los cerros al fondo.",
+      "en": "Frame the sloping streets against the hills.",
+      "zh": "拍摄坡道街巷时，可把山丘一并收入背景。"
+    }
+  },
+  "ataco": {
+    "area": "Concepción de Ataco",
+    "group": 2,
+    "map": "https://www.google.com/maps/search/?api=1&query=Centro+de+Concepci%C3%B3n+de+Ataco%2C+Concepci%C3%B3n+de+Ataco%2C+El+Salvador",
+    "sources": [
+      [
+        "El Salvador Travel · Ruta de las Flores",
+        "https://elsalvador.travel/esp/en/ruta-de-las-flores/"
+      ]
+    ],
+    "names": {
+      "es": "Centro de Concepción de Ataco",
+      "en": "Concepción de Ataco Town Centre",
+      "zh": "孔塞普西翁德阿塔科镇中心"
+    },
+    "intro": {
+      "es": "Murales, talleres y cafés dan al centro de Ataco un paseo distinto al de los senderos volcánicos.",
+      "en": "Murals, workshops and cafés shape a town walk in Ataco after the volcano trails.",
+      "zh": "壁画、工坊和咖啡馆串起阿塔科镇中心，走起来和火山步道是两种体验。"
+    },
+    "access": {
+      "es": "Sal del parque central hacia las calles de murales y deja tiempo para una parada de café.",
+      "en": "Set off from the central park into the mural streets and allow time for a coffee stop.",
+      "zh": "从中心公园走进壁画街巷，留一点时间喝杯咖啡。"
+    },
+    "photoTip": {
+      "es": "Busca un tramo de mural sin vehículos usando la acera de enfrente.",
+      "en": "Use the opposite sidewalk to frame an unobstructed section of mural.",
+      "zh": "站在人行道对面，找一段没有车辆遮挡的壁画取景。"
+    }
+  },
+  "juayua": {
+    "area": "Juayúa",
+    "group": 2,
+    "map": "https://www.google.com/maps/search/?api=1&query=Centro+de+Juay%C3%BAa%2C+Juay%C3%BAa%2C+El+Salvador",
+    "sources": [
+      [
+        "El Salvador Travel · Ruta de las Flores",
+        "https://elsalvador.travel/esp/en/ruta-de-las-flores/"
+      ]
+    ],
+    "names": {
+      "es": "Centro de Juayúa",
+      "en": "Juayúa Town Centre",
+      "zh": "瓦尤阿镇中心"
+    },
+    "intro": {
+      "es": "El parque y la iglesia marcan el centro de Juayúa, conocido por su feria gastronómica de fin de semana.",
+      "en": "The park and church anchor central Juayúa, known for its weekend food fair.",
+      "zh": "公园和教堂位于瓦尤阿镇中心，这里以周末美食集市闻名。"
+    },
+    "access": {
+      "es": "Empieza en el centro y deja el paseo a Los Chorros de la Calera para un bloque separado.",
+      "en": "Start downtown and set aside a separate block of time for Los Chorros de la Calera.",
+      "zh": "先逛镇中心，再单独留一段时间前往拉卡莱拉瀑布。"
+    },
+    "photoTip": {
+      "es": "Encuadra la iglesia desde el parque y los puestos desde el borde de la feria.",
+      "en": "Frame the church from the park and the stalls from the edge of the fair.",
+      "zh": "从公园拍教堂，在集市边缘拍摊位。"
+    }
+  },
+  "chorros-calera": {
+    "area": "Juayúa",
+    "group": 2,
+    "map": "https://www.google.com/maps/search/?api=1&query=Los+Chorros+de+la+Calera%2C+Juay%C3%BAa%2C+El+Salvador",
+    "sources": [
+      [
+        "Experiences El Salvador",
+        "https://experienceselsalvador.com/en/destinations/juayua/highlights/los-chorros-de-la-calera"
+      ]
+    ],
+    "names": {
+      "es": "Los Chorros de la Calera",
+      "en": "Los Chorros de la Calera Waterfalls",
+      "zh": "拉卡莱拉瀑布"
+    },
+    "intro": {
+      "es": "Las caídas de agua de La Calera forman una excursión de naturaleza separada del centro de Juayúa.",
+      "en": "La Calera’s cascades make a separate nature outing from central Juayúa.",
+      "zh": "拉卡莱拉的多道瀑布可单独安排成一次山水游览。"
+    },
+    "access": {
+      "es": "Pregunta en Juayúa por el acceso habilitado ese día y el regreso antes de bajar hacia el agua.",
+      "en": "Ask in Juayúa which access is open that day and arrange the return before descending toward the water.",
+      "zh": "下到水边前，先在瓦尤阿询问当天开放的入口并安排返程。"
+    },
+    "photoTip": {
+      "es": "Toma las fotos desde una superficie firme y mantén espacio respecto de las rocas mojadas.",
+      "en": "Shoot from firm ground and stay clear of wet rocks.",
+      "zh": "在稳固地面拍照，与湿滑岩石保持距离。"
+    }
+  },
+  "salcoatitan": {
+    "area": "Salcoatitán",
+    "group": 2,
+    "map": "https://www.google.com/maps/search/?api=1&query=Centro+de+Salcoatit%C3%A1n%2C+Salcoatit%C3%A1n%2C+El+Salvador",
+    "sources": [
+      [
+        "El Salvador Travel · Ruta de las Flores",
+        "https://elsalvador.travel/esp/en/ruta-de-las-flores/"
+      ]
+    ],
+    "names": {
+      "es": "Centro de Salcoatitán",
+      "en": "Salcoatitán Town Centre",
+      "zh": "萨尔科阿蒂坦镇中心"
+    },
+    "intro": {
+      "es": "Una vuelta por la plaza de Salcoatitán combina las iglesias del centro y una pausa de comida en la Ruta de las Flores.",
+      "en": "A loop around Salcoatitán’s square combines its central churches with a meal stop on the Flower Route.",
+      "zh": "绕萨尔科阿蒂坦广场一圈，可以看镇中心的教堂，也可以停下来吃一顿饭。"
+    },
+    "access": {
+      "es": "Estaciona en un punto permitido del casco urbano y recorre primero los alrededores de la plaza a pie.",
+      "en": "Use permitted parking in town and explore the streets around the square on foot first.",
+      "zh": "在镇内允许停车的位置下车，先步行绕广场走一圈。"
+    },
+    "photoTip": {
+      "es": "Desde la plaza puedes buscar un ángulo que reúna arquitectura y vida de calle.",
+      "en": "Look from the square for an angle that brings architecture and street life into the same frame.",
+      "zh": "从广场寻找一个能将建筑和街头场景放在同一画面里的角度。"
+    }
+  },
+  "nahuizalco": {
+    "area": "Nahuizalco",
+    "group": 2,
+    "map": "https://www.google.com/maps/search/?api=1&query=Centro+de+Nahuizalco%2C+Nahuizalco%2C+El+Salvador",
+    "sources": [
+      [
+        "El Salvador Travel · Ruta de las Flores",
+        "https://elsalvador.travel/esp/en/ruta-de-las-flores/"
+      ]
+    ],
+    "names": {
+      "es": "Centro de Nahuizalco",
+      "en": "Nahuizalco Town Centre",
+      "zh": "纳维萨尔科镇中心"
+    },
+    "intro": {
+      "es": "El centro de Nahuizalco es una parada para acercarse a la artesanía de fibras y al mercado local.",
+      "en": "Central Nahuizalco is a stop for woven crafts and the local market.",
+      "zh": "到纳维萨尔科镇中心，可以看纤维编织工艺，顺路逛当地市场。"
+    },
+    "access": {
+      "es": "Empieza en el parque central y organiza el regreso si te quedas para el mercado nocturno.",
+      "en": "Start in the central park and arrange your return if you stay for the night market.",
+      "zh": "从中心公园开始，若打算逛夜市，先安排好返程。"
+    },
+    "photoTip": {
+      "es": "Pide permiso antes de fotografiar a vendedores y artesanos trabajando.",
+      "en": "Ask before photographing vendors and artisans at work.",
+      "zh": "拍摄摊主和正在工作的手工艺人前，先征得同意。"
+    }
+  },
+  "ahuachapan": {
+    "area": "Ahuachapán",
+    "group": 2,
+    "map": "https://www.google.com/maps/search/?api=1&query=Parque+Concordia+de+Ahuachap%C3%A1n%2C+Ahuachap%C3%A1n%2C+El+Salvador",
+    "sources": [
+      [
+        "Wikipedia",
+        "https://es.wikipedia.org/wiki/Ahuachap%C3%A1n"
+      ]
+    ],
+    "names": {
+      "es": "Parque Concordia de Ahuachapán",
+      "en": "Parque Concordia, Ahuachapán",
+      "zh": "阿瓦查潘协和公园"
+    },
+    "intro": {
+      "es": "El Parque Concordia reúne el paseo urbano y la fachada de la iglesia de la Asunción en el centro de Ahuachapán.",
+      "en": "Parque Concordia links a downtown stroll with the façade of La Asunción church in Ahuachapán.",
+      "zh": "协和公园位于阿瓦查潘市中心，可散步并欣赏圣母升天教堂的立面。"
+    },
+    "access": {
+      "es": "Ve al centro de Ahuachapán y recorre el parque antes de continuar a los destinos termales fuera de la ciudad.",
+      "en": "Head downtown and walk the park before continuing to the hot springs outside the city.",
+      "zh": "先到阿瓦查潘市中心逛公园，再出城前往温泉。"
+    },
+    "photoTip": {
+      "es": "Usa el espacio abierto de la plaza para encuadrar la iglesia de frente.",
+      "en": "Use the open square to frame the church head-on.",
+      "zh": "利用广场开阔的空间，正面拍摄教堂。"
+    }
+  },
+  "termales-santa-teresa": {
+    "area": "Ahuachapán",
+    "group": 2,
+    "map": "https://www.google.com/maps/search/?api=1&query=Termales+de+Santa+Teresa%2C+Ahuachap%C3%A1n%2C+El+Salvador",
+    "sources": [
+      [
+        "El Salvador Travel",
+        "https://elsalvador.travel/esp/termales-de-santa-teresa/"
+      ]
+    ],
+    "names": {
+      "es": "Termales de Santa Teresa",
+      "en": "Santa Teresa Hot Springs",
+      "zh": "圣特雷莎温泉"
+    },
+    "intro": {
+      "es": "Las piscinas termales de Santa Teresa son una parada de descanso en las afueras de Ahuachapán.",
+      "en": "The thermal pools at Santa Teresa offer a rest stop outside Ahuachapán.",
+      "zh": "圣特雷莎的温泉池位于阿瓦查潘郊外，适合安排一段放松时间。"
+    },
+    "access": {
+      "es": "Busca la recepción del complejo y consulta sus modalidades de acceso antes de elegir visita de día o alojamiento.",
+      "en": "Find the resort reception and ask about access options before choosing a day visit or an overnight stay.",
+      "zh": "找到温泉设施的接待处，先了解入场方式，再决定当天往返还是住宿。"
+    },
+    "photoTip": {
+      "es": "Fotografía desde las áreas de circulación sin incluir a otros bañistas.",
+      "en": "Take photos from walkways while keeping other bathers out of frame.",
+      "zh": "在通道上取景，避开其他泡温泉的游客。"
+    }
+  },
+  "laguna-el-espino": {
+    "area": "Ahuachapán",
+    "group": 2,
+    "map": "https://www.google.com/maps/search/?api=1&query=Laguna+El+Espino%2C+Ahuachap%C3%A1n%2C+El+Salvador",
+    "sources": [],
+    "names": {
+      "es": "Laguna El Espino",
+      "en": "El Espino Lagoon",
+      "zh": "埃尔埃斯皮诺湖"
+    },
+    "intro": {
+      "es": "La laguna se encuentra al oeste del casco urbano de Ahuachapán y ofrece un paisaje de agua y laderas.",
+      "en": "The lagoon west of central Ahuachapán offers a landscape of water and hillsides.",
+      "zh": "埃尔埃斯皮诺湖位于阿瓦查潘市区以西，周围是湖水与山坡。"
+    },
+    "access": {
+      "es": "Sal de Ahuachapán con el acceso a la ribera ya elegido y recorre únicamente las zonas abiertas al público.",
+      "en": "Choose your shore access before leaving Ahuachapán and visit only areas open to the public.",
+      "zh": "离开阿瓦查潘前先选好湖岸入口，沿对公众开放的区域游览。"
+    },
+    "photoTip": {
+      "es": "Busca una vista donde se lean juntas la ladera y su línea en el agua.",
+      "en": "Look for a view that shows the hillside and its outline on the water together.",
+      "zh": "找一个能同时拍到山坡和水中倒影的角度。"
+    }
+  },
+  "parque-central-izalco": {
+    "area": "Izalco",
+    "group": 3,
+    "map": "https://www.google.com/maps/search/?api=1&query=Centro+de+Izalco%2C+Izalco%2C+El+Salvador",
+    "sources": [
+      [
+        "Wikipedia",
+        "https://es.wikipedia.org/wiki/Izalco"
+      ]
+    ],
+    "names": {
+      "es": "Centro de Izalco",
+      "en": "Izalco Town Centre",
+      "zh": "伊萨尔科镇中心"
+    },
+    "intro": {
+      "es": "En el casco urbano de Izalco, los barrios históricos y sus templos proponen un paseo diferente al ascenso al volcán.",
+      "en": "Izalco’s historic neighborhoods and churches offer a town walk distinct from the volcano hike.",
+      "zh": "伊萨尔科镇上的历史街区与教堂，适合在登火山之外安排一段步行游览。"
+    },
+    "access": {
+      "es": "Navega al centro urbano de Izalco, y desde allí continúa por las calles de los barrios históricos.",
+      "en": "Navigate to central Izalco, then continue on foot into the historic neighborhoods.",
+      "zh": "导航到伊萨尔科镇中心，再步行走进历史街区。"
+    },
+    "photoTip": {
+      "es": "Busca una calle con vista al volcán para mostrar el vínculo entre el pueblo y la montaña.",
+      "en": "Find a street with a volcano view to show how town and mountain sit together.",
+      "zh": "找一条能望见火山的街道，拍下镇子和山的相对位置。"
+    }
+  },
+  "iglesia-asuncion-izalco": {
+    "area": "Izalco",
+    "group": 3,
+    "map": "https://www.google.com/maps/search/?api=1&query=Iglesia+de+la+Asunci%C3%B3n+de+Izalco%2C+Izalco%2C+El+Salvador",
+    "sources": [
+      [
+        "Wikipedia",
+        "https://es.wikipedia.org/wiki/Izalco"
+      ]
+    ],
+    "names": {
+      "es": "Iglesia de la Asunción de Izalco",
+      "en": "La Asunción Church, Izalco",
+      "zh": "伊萨尔科圣母升天教堂"
+    },
+    "intro": {
+      "es": "El templo y los vestigios históricos de La Asunción cuentan parte de la historia del barrio del mismo nombre.",
+      "en": "The church and historic remains of La Asunción tell part of the story of the neighborhood of the same name.",
+      "zh": "圣母升天教堂及其历史遗迹，记录着同名街区的一段往事。"
+    },
+    "access": {
+      "es": "Busca la iglesia de la Asunción por su nombre; reserva tiempo para ver el conjunto desde la calle.",
+      "en": "Look up La Asunción Church by name and allow time to take in the ensemble from the street.",
+      "zh": "按教堂的专名导航，留点时间从街上看整组建筑。"
+    },
+    "photoTip": {
+      "es": "Usa una vista lateral para captar el contraste entre los materiales del conjunto.",
+      "en": "Use a side view to capture the contrast between the materials in the ensemble.",
+      "zh": "从侧面取景，可以把建筑群不同材料的质感拍出来。"
+    }
+  },
+  "iglesia-dolores-izalco": {
+    "area": "Izalco",
+    "group": 3,
+    "map": "https://www.google.com/maps/search/?api=1&query=Iglesia+de+Nuestra+Se%C3%B1ora+de+los+Dolores+de+Izalco%2C+Izalco%2C+El+Salvador",
+    "sources": [
+      [
+        "Wikipedia",
+        "https://es.wikipedia.org/wiki/Izalco"
+      ]
+    ],
+    "names": {
+      "es": "Iglesia de Nuestra Señora de los Dolores de Izalco",
+      "en": "Nuestra Señora de los Dolores Church, Izalco",
+      "zh": "伊萨尔科圣母七苦教堂"
+    },
+    "intro": {
+      "es": "La iglesia de los Dolores da nombre a una de las paradas del recorrido por el Izalco histórico.",
+      "en": "Los Dolores Church marks a distinct stop on a walk through historic Izalco.",
+      "zh": "圣母七苦教堂是步行探访伊萨尔科历史街区的一站。"
+    },
+    "access": {
+      "es": "Usa el nombre completo en el mapa y consulta en la puerta los horarios de culto antes de entrar.",
+      "en": "Use the full name on the map and check service times at the entrance before going in.",
+      "zh": "在地图上用教堂全名导航，到门口先看礼拜时刻再入内。"
+    },
+    "photoTip": {
+      "es": "Aléjate hasta que toda la fachada entre en la toma, sin ocupar la calzada.",
+      "en": "Step back until the whole façade fits, keeping out of the roadway.",
+      "zh": "在安全的人行空间往后退，把整面立面拍进画面。"
+    }
+  },
+  "catedral-sonsonate": {
+    "area": "Sonsonate",
+    "group": 3,
+    "map": "https://www.google.com/maps/search/?api=1&query=Catedral+de+la+Sant%C3%ADsima+Trinidad+de+Sonsonate%2C+Sonsonate%2C+El+Salvador",
+    "sources": [
+      [
+        "Wikipedia",
+        "https://es.wikipedia.org/wiki/Sonsonate_%28El_Salvador%29"
+      ]
+    ],
+    "names": {
+      "es": "Catedral de la Santísima Trinidad de Sonsonate",
+      "en": "Holy Trinity Cathedral, Sonsonate",
+      "zh": "松索纳特圣三一主教座堂"
+    },
+    "intro": {
+      "es": "La catedral es uno de los edificios que definen el centro de Sonsonate frente al Parque Rafael Campo.",
+      "en": "The cathedral helps define downtown Sonsonate, facing Parque Rafael Campo.",
+      "zh": "主教座堂面对拉斐尔·坎波公园，是松索纳特市中心醒目的建筑之一。"
+    },
+    "access": {
+      "es": "Comienza el paseo en el parque frente a la catedral; consulta el acceso al interior en el templo.",
+      "en": "Start in the square opposite the cathedral, then ask at the church about access to the interior.",
+      "zh": "从教堂对面的公园出发，到教堂门口询问能否入内。"
+    },
+    "photoTip": {
+      "es": "Cruza al parque para encuadrar la fachada completa.",
+      "en": "Cross to the square to frame the full façade.",
+      "zh": "走到公园一侧，把完整立面拍进去。"
+    }
+  },
+  "parque-central-sonsonate": {
+    "area": "Sonsonate",
+    "group": 3,
+    "map": "https://www.google.com/maps/search/?api=1&query=Parque+Rafael+Campo%2C+Sonsonate%2C+El+Salvador",
+    "sources": [
+      [
+        "El Salvador Travel · Sonsonate",
+        "https://elsalvador.travel/esp/sonsonate/"
+      ]
+    ],
+    "names": {
+      "es": "Parque Rafael Campo",
+      "en": "Parque Rafael Campo, Sonsonate",
+      "zh": "拉斐尔·坎波公园"
+    },
+    "intro": {
+      "es": "La plaza del centro de Sonsonate es un punto de encuentro y un lugar para orientar el paseo urbano.",
+      "en": "Sonsonate’s central square is a meeting place and a starting point for a walk downtown.",
+      "zh": "这座市中心广场是当地人碰面的地方，也适合作为松索纳特步行游览的起点。"
+    },
+    "access": {
+      "es": "Llega por el centro de Sonsonate y recorre la plaza antes de continuar hacia la catedral o la estación histórica.",
+      "en": "Reach downtown Sonsonate and walk around the square before continuing toward the cathedral or the historic station.",
+      "zh": "抵达松索纳特市中心，先沿广场走一圈，再前往主教座堂或历史车站。"
+    },
+    "photoTip": {
+      "es": "Incluye el paseo de la plaza en el primer plano para situar la arquitectura del centro.",
+      "en": "Place the square’s walkway in the foreground to give context to the downtown architecture.",
+      "zh": "把广场步道放在前景，带出市中心建筑与广场的关系。"
+    }
+  },
+  "museo-ferrocarril-sonsonate": {
+    "area": "Sonsonate",
+    "group": 3,
+    "map": "https://www.google.com/maps/search/?api=1&query=Museo+del+Ferrocarril+de+Sonsonate%2C+Sonsonate%2C+El+Salvador",
+    "sources": [
+      [
+        "El Salvador Travel · Sonsonate",
+        "https://elsalvador.travel/esp/sonsonate/"
+      ]
+    ],
+    "names": {
+      "es": "Museo del Ferrocarril de Sonsonate",
+      "en": "Sonsonate Railway Museum",
+      "zh": "松索纳特铁路博物馆"
+    },
+    "intro": {
+      "es": "El patrimonio ferroviario de Sonsonate se aprecia a través de su antigua estación y del material ferroviario que conserva.",
+      "en": "Sonsonate’s old station and surviving railway equipment tell the story of the city’s rail heritage.",
+      "zh": "从旧车站和保存下来的铁路设备，可以看到松索纳特的铁路历史。"
+    },
+    "access": {
+      "es": "Navega al recinto ferroviario de Sonsonate y consulta el acceso al museo antes de sumar este punto al paseo del centro.",
+      "en": "Navigate to the Sonsonate railway grounds and check museum access before adding it to your downtown walk.",
+      "zh": "导航至松索纳特铁路旧址，先确认博物馆开放安排，再把它加入市区行程。"
+    },
+    "photoTip": {
+      "es": "Desde las áreas habilitadas, usa las líneas de la vía para dirigir la vista hacia el material ferroviario.",
+      "en": "From designated visitor areas, use the tracks as leading lines toward the railway equipment.",
+      "zh": "在游客可通行区域，用铁轨的线条把视线引向铁路展品。"
+    }
+  },
+  "barra-santiago": {
+    "area": "Jujutla, Ahuachapán",
+    "group": 4,
+    "map": "https://www.google.com/maps/search/?api=1&query=Barra+de+Santiago%2C+Jujutla%2C+Ahuachap%C3%A1n%2C+El+Salvador",
+    "sources": [
+      [
+        "Wikipedia",
+        "https://es.wikipedia.org/wiki/Barra_de_Santiago"
+      ]
+    ],
+    "names": {
+      "es": "Barra de Santiago",
+      "en": "Barra de Santiago",
+      "zh": "圣地亚哥沙洲"
+    },
+    "intro": {
+      "es": "En la costa de Ahuachapán, la barra separa el Pacífico de un estero con manglares.",
+      "en": "On the Ahuachapán coast, the sandbar separates the Pacific from a mangrove estuary.",
+      "zh": "阿瓦查潘海岸的这道沙洲，把太平洋与长有红树林的河口隔开。"
+    },
+    "access": {
+      "es": "Distingue el acceso a la playa del embarque hacia el estero y acuerda el punto de regreso si contratas una lancha.",
+      "en": "Distinguish beach access from the estuary boat landing, and agree on a return point if hiring a boat.",
+      "zh": "分清海滩入口和河口乘船点。如需包船，先约好返程下船的位置。"
+    },
+    "photoTip": {
+      "es": "Desde tierra firme, fotografía el borde del manglar con reflejos en el estero.",
+      "en": "From firm ground, photograph the mangrove edge and its reflections in the estuary.",
+      "zh": "在稳固地面拍摄河口边缘的红树林与倒影。"
+    }
+  },
+  "playa-metalio": {
+    "area": "Acajutla, Sonsonate",
+    "group": 4,
+    "map": "https://www.google.com/maps/search/?api=1&query=Playa+Metal%C3%ADo%2C+Acajutla%2C+Sonsonate%2C+El+Salvador",
+    "sources": [],
+    "names": {
+      "es": "Playa Metalío",
+      "en": "Metalío Beach",
+      "zh": "梅塔利奥海滩"
+    },
+    "intro": {
+      "es": "Metalío ofrece una vista abierta del Pacífico en la costa de Sonsonate, al oeste de Acajutla.",
+      "en": "Metalío looks out over the open Pacific on the Sonsonate coast west of Acajutla.",
+      "zh": "梅塔利奥位于松索纳特海岸、阿卡胡特拉以西，面向开阔的太平洋。"
+    },
+    "access": {
+      "es": "Elige un acceso de playa y acuerda allí mismo el regreso si llegas en transporte contratado.",
+      "en": "Pick a beach access and arrange pickup at that same point if using hired transport.",
+      "zh": "先选定海滩入口。如搭乘包车，可约在同一个入口接回。"
+    },
+    "photoTip": {
+      "es": "Fotografía la línea del oleaje desde arena seca y deja espacio para el horizonte.",
+      "en": "Shoot the surf line from dry sand and leave room for the horizon.",
+      "zh": "在干沙上拍海浪线，为地平线留一点空间。"
+    }
+  },
+  "playa-los-cobanos": {
+    "area": "Acajutla, Sonsonate",
+    "group": 4,
+    "map": "https://www.google.com/maps/search/?api=1&query=Playa+Los+C%C3%B3banos%2C+Acajutla%2C+Sonsonate%2C+El+Salvador",
+    "sources": [
+      [
+        "El Salvador Travel",
+        "https://elsalvador.travel/esp/los-cobanos/"
+      ]
+    ],
+    "names": {
+      "es": "Playa Los Cóbanos",
+      "en": "Los Cóbanos Beach",
+      "zh": "洛斯科瓦诺斯海滩"
+    },
+    "intro": {
+      "es": "La costa de Los Cóbanos combina playa, roca y un entorno marino protegido frente a Acajutla.",
+      "en": "Los Cóbanos combines beach, rock and a protected marine environment off Acajutla.",
+      "zh": "阿卡胡特拉附近的洛斯科瓦诺斯有沙滩、岩岸和受保护的海洋环境。"
+    },
+    "access": {
+      "es": "Llega al poblado de Los Cóbanos y consulta a un operador local si planeas una actividad en el agua.",
+      "en": "Head to the village of Los Cóbanos and ask a local operator if you are planning an activity on the water.",
+      "zh": "先到洛斯科瓦诺斯村。如计划下水活动，可向当地运营者咨询。"
+    },
+    "photoTip": {
+      "es": "Encuadra la transición entre roca y agua desde un punto firme en tierra.",
+      "en": "Frame the transition between rock and water from a stable point on land.",
+      "zh": "在陆地上找一处稳固位置，拍摄岩岸与海水的交界。"
+    }
+  },
+  "lago-guija": {
+    "area": "Metapán, Santa Ana",
+    "group": 4,
+    "map": "https://www.google.com/maps/search/?api=1&query=Lago+de+G%C3%BCija%2C+Metap%C3%A1n%2C+Santa+Ana%2C+El+Salvador",
+    "sources": [
+      [
+        "Wikipedia",
+        "https://es.wikipedia.org/wiki/Lago_de_G%C3%BCija"
+      ]
+    ],
+    "names": {
+      "es": "Lago de Güija",
+      "en": "Lake Güija",
+      "zh": "圭哈湖"
+    },
+    "intro": {
+      "es": "El lago cruza la frontera entre El Salvador y Guatemala. Desde Metapán se organiza la visita a su orilla salvadoreña.",
+      "en": "The lake straddles El Salvador and Guatemala. Metapán is a base for visiting its Salvadoran shore.",
+      "zh": "圭哈湖横跨萨尔瓦多与危地马拉。从梅塔潘出发，可探访萨尔瓦多一侧的湖岸。"
+    },
+    "access": {
+      "es": "Elige un embarcadero o punto de acceso concreto desde Metapán antes de salir hacia la ribera.",
+      "en": "Choose a specific landing or access point from Metapán before setting out for the shore.",
+      "zh": "离开梅塔潘前，先确定要去的码头或湖岸入口。"
+    },
+    "photoTip": {
+      "es": "Para mostrar la escala del lago, incluye un tramo de orilla en lugar de llenar la imagen solo con agua.",
+      "en": "Include a stretch of shore in the frame to convey the scale of the lake.",
+      "zh": "把一段湖岸带进画面，能更直观地表现湖面的尺度。"
+    }
+  },
+  "metapan": {
+    "area": "Metapán, Santa Ana",
+    "group": 4,
+    "map": "https://www.google.com/maps/search/?api=1&query=Iglesia+de+San+Pedro+Ap%C3%B3stol+de+Metap%C3%A1n%2C+Metap%C3%A1n%2C+Santa+Ana%2C+El+Salvador",
+    "sources": [
+      [
+        "Wikipedia",
+        "https://es.wikipedia.org/wiki/Metap%C3%A1n"
+      ]
+    ],
+    "names": {
+      "es": "Iglesia de San Pedro Apóstol de Metapán",
+      "en": "San Pedro Apóstol Church, Metapán",
+      "zh": "梅塔潘圣伯多禄教堂"
+    },
+    "intro": {
+      "es": "La iglesia de San Pedro Apóstol es una parada arquitectónica en el centro de Metapán, camino a los paisajes del norte de Santa Ana.",
+      "en": "San Pedro Apóstol Church is an architectural stop in central Metapán on the way to northern Santa Ana’s landscapes.",
+      "zh": "到圣安娜省北部游览，可在梅塔潘镇中心停下来看看圣伯多禄教堂。"
+    },
+    "access": {
+      "es": "Navega a la iglesia en el centro de Metapán y encadena por separado el traslado hacia Güija o Montecristo.",
+      "en": "Navigate to the church in central Metapán and arrange onward transport to Güija or Montecristo separately.",
+      "zh": "导航到梅塔潘镇中心的教堂，之后再单独安排去圭哈湖或蒙特克里斯托的交通。"
+    },
+    "photoTip": {
+      "es": "Mira primero de frente el perfil de las torres y luego acércate a los detalles del portal.",
+      "en": "Start with a frontal view of the towers, then move closer to the entrance details.",
+      "zh": "先从正面看塔楼轮廓，再走近观察门廊细节。"
+    }
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "santa-ana-volcan": {
+    "src": "/gallery/places/santa-ana-volcan.jpg",
+    "credit": "JMRAFFi",
+    "source": "https://commons.wikimedia.org/wiki/File:Volc%C3%A1n_Ilamatepec.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "izalco-volcan": {
+    "src": "/gallery/places/izalco-volcan.jpg",
+    "credit": "JMRAFFi",
+    "source": "https://commons.wikimedia.org/wiki/File:Volc%C3%A1n_de_Izalco_JR.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "lago-coatepeque": {
+    "src": "/gallery/places/lago-coatepeque.jpg",
+    "credit": "JMRAFFi",
+    "source": "https://commons.wikimedia.org/wiki/File:Coatepeque_Vista1.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "catedral-santa-ana": {
+    "src": "/gallery/places/catedral-santa-ana.jpg",
+    "credit": "YessicaGuerra19",
+    "source": "https://commons.wikimedia.org/wiki/File:Santa_Ana_Catedral_Nuestra_Se%C3%B1ora_de_Santa_Ana_2.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "parque-libertad-santa-ana": {
+    "src": "/gallery/places/parque-libertad-santa-ana.jpg",
+    "credit": "Erickssonr",
+    "source": "https://commons.wikimedia.org/wiki/File:Parque_Libertad_en_Santa_Ana,_El_Salvador_-_2013.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "palacio-municipal-santa-ana": {
+    "src": "/gallery/places/palacio-municipal-santa-ana.jpg",
+    "credit": "YessicaGuerra19",
+    "source": "https://commons.wikimedia.org/wiki/File:Alcald%C3%ADa_de_Santa_Ana,_El_Salvador_-_2013.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "iglesia-santiago-chalchuapa": {
+    "src": "/gallery/places/iglesia-santiago-chalchuapa.jpg",
+    "credit": "YessicaGuerra19",
+    "source": "https://commons.wikimedia.org/wiki/File:Chalchuapa_Iglesia_Santiago_Apostol,_El_Salvador.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "laguna-verde-apaneca": {
+    "src": "/gallery/places/laguna-verde-apaneca.jpg",
+    "credit": "ElmerGuevara",
+    "source": "https://commons.wikimedia.org/wiki/File:Laguna_Verde_de_Apaneca.JPG",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "apaneca": {
+    "src": "/gallery/places/apaneca.jpg",
+    "credit": "Roberto Alas",
+    "source": "https://commons.wikimedia.org/wiki/File:Apaneca_-_panoramio.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "juayua": {
+    "src": "/gallery/places/juayua.jpg",
+    "credit": "ClauH0288",
+    "source": "https://commons.wikimedia.org/wiki/File:PANORAMICA_PLAZA_CENTRAL_JUAYUA_1.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "chorros-calera": {
+    "src": "/gallery/places/chorros-calera.jpg",
+    "credit": "ElmerGuevara",
+    "source": "https://commons.wikimedia.org/wiki/File:Chorros_de_La_Calera.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "nahuizalco": {
+    "src": "/gallery/places/nahuizalco.jpg",
+    "credit": "Efegé",
+    "source": "https://commons.wikimedia.org/wiki/File:Iglesia_San_Juan_Bautista_Nahuizalco.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "ahuachapan": {
+    "src": "/gallery/places/ahuachapan.jpg",
+    "credit": "YessicaGuerra19",
+    "source": "https://commons.wikimedia.org/wiki/File:Ahuachapan_Parroquia_Nuestra_Se%C3%B1ora_de_la_Asuncion.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "catedral-sonsonate": {
+    "src": "/gallery/places/catedral-sonsonate.jpg",
+    "credit": "Stvn87",
+    "source": "https://commons.wikimedia.org/wiki/File:Catedral_de_Sonsonate.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "barra-santiago": {
+    "src": "/gallery/places/barra-santiago.jpg",
+    "credit": "Emily Amaya",
+    "source": "https://commons.wikimedia.org/wiki/File:Manglarbarrades.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "playa-los-cobanos": {
+    "src": "/gallery/places/playa-los-cobanos.jpg",
+    "credit": "Metztli",
+    "source": "https://commons.wikimedia.org/wiki/File:Playa_Los_C%C3%B3banos,_El_Salvador_000_0025.jpg",
+    "license": "GFDL",
+    "licenseUrl": "http://www.gnu.org/copyleft/fdl.html"
+  },
+  "lago-guija": {
+    "src": "/gallery/places/lago-guija.jpg",
+    "credit": "JMRAFFi",
+    "source": "https://commons.wikimedia.org/wiki/File:G%C3%BCija_El_Salvador.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "metapan": {
+    "src": "/gallery/places/metapan.jpg",
+    "credit": "Alex Martínez",
+    "source": "https://commons.wikimedia.org/wiki/File:Iglesia_Colonial_Metapan.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "tazumal": {
+    "src": "/gallery/places/tazumal.jpg",
+    "credit": "Mariordo  (Mario Roberto Durán Ortiz)",
+    "source": "https://commons.wikimedia.org/wiki/File:Tazumal_Panorama_2.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "termales-santa-teresa": {
+    "source": "https://medium.com/%40TheCanvasNomad/exploring-the-natural-wonders-of-termales-de-santa-teresa-el-salvador-6ee49043a376",
+    "credit": "The Canvas Nomad",
+    "src": "/gallery/places/termales-santa-teresa.jpg"
+  },
+  "iglesia-asuncion-izalco": {
+    "source": "https://llanitoizalcoturismo.blogspot.com/2016/12/ruinas-de-iglesia-asuncion.html",
+    "credit": "El Llanito Izalco-Turismo",
+    "src": "/gallery/places/iglesia-asuncion-izalco.jpg"
+  },
+  "salcoatitan": {
+    "source": "https://x.com/NoticieroSLV/status/1913778394916888581",
+    "credit": "Noticiero El Salvador",
+    "src": "/gallery/places/salcoatitan.jpg"
+  },
+  "ataco": {
+    "source": "https://elsalvadorinfo.net/concepcion-de-ataco-el-salvador/",
+    "credit": "El Salvador Info",
+    "src": "/gallery/places/ataco.jpg"
+  },
+  "playa-metalio": {
+    "source": "https://www.laprensagrafica.com/elsalvador/DOM-incumple-proyecto-en-playa-Metalio-20250709-0073.html",
+    "credit": "La Prensa Gráfica",
+    "src": "/gallery/places/playa-metalio.webp"
+  },
+  "calvario-santa-ana": {
+    "source": "https://periodicolavoz401572895.wordpress.com/2018/06/06/iglesia-el-calvario-de-santa-ana-una-joya-arquitectonica/",
+    "credit": "Periódico La Voz",
+    "src": "/gallery/places/calvario-santa-ana.jpg"
+  },
+  "laguna-las-ninfas": {
+    "source": "https://elsalvadoregionmagica.blogspot.com/2020/08/la-laguna-las-ninfas-en-apaneca.html",
+    "credit": "El Salvador Región Mágica",
+    "src": "/gallery/places/laguna-las-ninfas.png"
+  },
+  "laguna-el-espino": {
+    "source": "https://guiaturisticasalvadorena.blogspot.com/2018/03/laguna-del-espino.html",
+    "credit": "Guía Turística Salvadoreña",
+    "src": "/gallery/places/laguna-el-espino.jpg"
+  },
+  "parque-central-sonsonate": {
+    "source": "https://porttada.com/cientos-de-sonsonatecos-acudieron-a-la-apertura-del-parque-rafael-campo",
+    "credit": "Porttada",
+    "src": "/gallery/places/parque-central-sonsonate.jpg"
+  },
+  "museo-ferrocarril-sonsonate": {
+    "source": "https://www.laprensagrafica.com/elsalvador/Conozca-el-Museo-del-Ferrocarril-un-viaje-por-la-historia-de-estas-maquinas-que-ahora-duermen-en-Sonsonate-20210805-0015.html",
+    "credit": "La Prensa Gráfica",
+    "src": "/gallery/places/museo-ferrocarril-sonsonate.webp"
+  },
+  "laguna-cuscachapa": {
+    "source": "https://diarioelsalvador.com/chalchuapa-un-distrito-que-conecta-con-el-mundo-maya/784720/",
+    "credit": "Diario El Salvador",
+    "src": "/gallery/places/laguna-cuscachapa.jpg"
+  },
+  "parque-central-izalco": {
+    "source": "https://www.elsalvador.com/h-noticias/h-nacional/izalco-arquitectura-salvadorena-/1009047/2022/",
+    "credit": "El Diario de Hoy",
+    "src": "/gallery/places/parque-central-izalco.jpg"
+  },
+  "iglesia-dolores-izalco": {
+    "src": "/gallery/places/iglesia-dolores-izalco.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Iglesia_de_la_Parroquia_Nuestra_Se%C3%B1ora_de_los_Dolores_Izalco.jpg",
+    "credit": "Wikimedia Commons"
+  }
+}

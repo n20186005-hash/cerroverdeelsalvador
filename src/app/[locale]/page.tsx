@@ -1,4 +1,5 @@
 import { setRequestLocale } from 'next-intl/server';
+import { site, heroImageUrl } from '@/config/site';
 import Header from '@/components/Header';
 import Hero from '@/components/Hero';
 import VisitorInfo from '@/components/VisitorInfo';
@@ -15,6 +16,8 @@ import ServicesSection from '@/components/ServicesSection';
 import Gallery from '@/components/Gallery';
 import Reviews from '@/components/Reviews';
 import MapEmbed from '@/components/MapEmbed';
+import { placeLabels } from '@/lib/place-labels';
+import type { PlaceLocale } from '@/lib/places';
 import NearbySection from '@/components/NearbySection';
 import SeasonsSection from '@/components/SeasonsSection';
 import PersonasSection from '@/components/PersonasSection';
@@ -24,6 +27,37 @@ import FaqSection from '@/components/FaqSection';
 import SourcesSection from '@/components/SourcesSection';
 import Footer from '@/components/Footer';
 import { fetchWeatherData, WeatherData } from '@/lib/weather';
+
+const touristAttractionLd = {
+  '@context': 'https://schema.org',
+  '@type': 'TouristAttraction',
+  '@id': `${site.baseUrl}/#attraction`,
+  name: site.fullName,
+  alternateName: [
+    site.shortName,
+    site.fullNameZh,
+    `${site.city} ${site.fullName}`,
+  ],
+  description: `Comprehensive visitor guide to ${site.fullName} in ${site.city}, ${site.region}, ${site.country}. National park on an extinct volcano with cloud forest and viewpoints over ${site.landmark1} and ${site.landmark2}.`,
+  url: site.baseUrl,
+  image: [heroImageUrl],
+  isAccessibleForFree: false,
+  telephone: site.phone,
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress: site.fullName,
+    addressLocality: site.city,
+    addressRegion: site.region,
+    addressCountry: site.countryCode,
+  },
+  geo: {
+    '@type': 'GeoCoordinates',
+    latitude: site.latitude,
+    longitude: site.longitude,
+  },
+  hasMap: site.mapsUrl,
+  sameAs: [site.mapsUrl, site.tourismUrl],
+};
 
 const hikingNotice = {
   es: {
@@ -84,6 +118,7 @@ export default async function HomePage({
 
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(touristAttractionLd) }} />
       <Header />
       <main>
         <Hero />
@@ -119,6 +154,9 @@ export default async function HomePage({
         <Reviews />
         <MapEmbed />
         <NearbySection />
+        <div className="max-w-5xl mx-auto px-4 sm:px-6 mb-6">
+          <a className="underline underline-offset-4" href={`/${locale}/lugares`}>{placeLabels[locale as PlaceLocale].directory}</a>
+        </div>
         <section className="px-4 sm:px-6 pb-12"><div className="max-w-5xl mx-auto"><h2 className="font-display text-2xl font-semibold mb-4">{locale === 'zh' ? '探索其他目的地' : locale === 'en' ? 'Explore other destinations' : 'Descubre otros destinos'}</h2><ul className="space-y-3"><li><a className="underline" href={`/${locale}/lugares/tazumal`}>{locale === 'zh' ? '塔苏马尔考古公园' : locale === 'en' ? 'Tazumal Archaeological Park' : 'Parque Arqueológico Tazumal'}</a></li><li><a className="underline" href={`/${locale}/lugares/sihuatehuacan`}>{locale === 'zh' ? '西瓦特瓦坎休闲公园' : locale === 'en' ? 'Sihuatehuacán Recreational Park' : 'Parque Recreativo Sihuatehuacán'}</a></li><li><a className="underline" href={`/${locale}/lugares/casa-blanca`}>{locale === 'zh' ? '卡萨布兰卡考古公园' : locale === 'en' ? 'Casa Blanca Archaeological Park' : 'Parque Arqueológico Casa Blanca'}</a></li><li><a className="underline" href={`/${locale}/lugares/atecozol`}>{locale === 'zh' ? '阿特科索尔休闲公园' : locale === 'en' ? 'Atecozol Recreational Park' : 'Parque Recreativo Atecozol'}</a></li><li><a className="underline" href={`/${locale}/lugares/joya-de-ceren`}>{locale === 'zh' ? '霍亚德塞伦考古公园' : locale === 'en' ? 'Joya de Cerén Archaeological Park' : 'Parque Arqueológico Joya de Cerén'}</a></li><li><a className="underline" href={`/${locale}/lugares/san-andres`}>{locale === 'zh' ? '圣安德烈斯考古公园' : locale === 'en' ? 'San Andrés Archaeological Park' : 'Parque Arqueológico San Andrés'}</a></li><li><a className="underline" href={`/${locale}/lugares/museo-regional-occidente`}>{locale === 'zh' ? '萨尔瓦多西部地区博物馆' : locale === 'en' ? 'Museum of the Western Region' : 'Museo Regional de Occidente'}</a></li><li><a className="underline" href={`/${locale}/lugares/montecristo`}>{locale === 'zh' ? '蒙特克里斯托国家公园' : locale === 'en' ? 'Montecristo National Park' : 'Parque Nacional Montecristo'}</a></li><li><a className="underline" href={`/${locale}/lugares/teatro-nacional-santa-ana`}>{locale === 'zh' ? '圣安娜国家剧院' : locale === 'en' ? 'Santa Ana National Theatre' : 'Teatro Nacional de Santa Ana'}</a></li><li><a className="underline" href={`/${locale}/lugares/cihuatan`}>{locale === 'zh' ? '西瓦坦考古公园' : locale === 'en' ? 'Cihuatán Archaeological Park' : 'Parque Arqueológico Cihuatán'}</a></li><li><a className="underline" href={`/${locale}/lugares/balboa`}>{locale === 'zh' ? '巴尔博亚自然公园' : locale === 'en' ? 'Balboa Natural Park' : 'Parque Natural Balboa'}</a></li><li><a className="underline" href={`/${locale}/lugares/apulo`}>{locale === 'zh' ? '阿普洛休闲公园' : locale === 'en' ? 'Apulo Recreational Park' : 'Parque Recreativo Apulo'}</a></li><li><a className="underline" href={`/${locale}/lugares/amapulapa`}>{locale === 'zh' ? '阿马普拉帕休闲公园' : locale === 'en' ? 'Amapulapa Recreational Park' : 'Parque Recreativo Amapulapa'}</a></li><li><a className="underline" href={`/${locale}/lugares/apastepeque`}>{locale === 'zh' ? '阿帕斯特佩克湖休闲公园' : locale === 'en' ? 'Laguna de Apastepeque Recreational Park' : 'Parque Recreativo Laguna de Apastepeque'}</a></li><li><a className="underline" href={`/${locale}/lugares/muna`}>{locale === 'zh' ? '国家人类学博物馆 MUNA' : locale === 'en' ? 'National Museum of Anthropology (MUNA)' : 'Museo Nacional de Antropología (MUNA)'}</a></li><li><a className="underline" href={`/${locale}/lugares/marte`}>{locale === 'zh' ? '萨尔瓦多艺术博物馆 MARTE' : locale === 'en' ? 'Salvadoran Museum of Art (MARTE)' : 'Museo de Arte de El Salvador (MARTE)'}</a></li><li><a className="underline" href={`/${locale}/lugares/ichanmichen`}>{locale === 'zh' ? '伊昌米琴休闲公园' : locale === 'en' ? 'Ichanmichen Recreational Park' : 'Parque Recreativo Ichanmichen'}</a></li><li><a className="underline" href={`/${locale}/lugares/los-chorros`}>{locale === 'zh' ? '洛斯乔罗斯休闲公园' : locale === 'en' ? 'Los Chorros Recreational Park' : 'Parque Recreativo Los Chorros'}</a></li><li><a className="underline" href={`/${locale}/lugares/puerta-del-diablo`}>{locale === 'zh' ? '魔鬼之门自然公园' : locale === 'en' ? 'Puerta del Diablo Natural Park' : 'Parque Natural Puerta del Diablo'}</a></li><li><a className="underline" href={`/${locale}/lugares/walter-thilo-deininger`}>{locale === 'zh' ? '瓦尔特·蒂洛·戴宁格冒险公园' : locale === 'en' ? 'Walter Thilo Deininger Adventure Park' : 'Parque de Aventuras Walter Thilo Deininger'}</a></li><li><a className="underline" href={`/${locale}/lugares/agua-fria`}>{locale === 'zh' ? "阿瓜弗里亚休闲公园" : locale === 'en' ? "Agua Fría Recreational Park" : "Parque Recreativo Agua Fría"}</a></li><li><a className="underline" href={`/${locale}/lugares/altos-de-la-cueva`}>{locale === 'zh' ? "阿尔托斯德拉库埃瓦休闲公园" : locale === 'en' ? "Altos de la Cueva Recreational Park" : "Parque Recreativo Altos de la Cueva"}</a></li><li><a className="underline" href={`/${locale}/lugares/saburo-hirao`}>{locale === 'zh' ? "萨布罗·希劳自然公园" : locale === 'en' ? "Saburo Hirao Natural Park" : "Parque Natural Saburo Hirao"}</a></li><li><a className="underline" href={`/${locale}/lugares/costa-del-sol`}>{locale === 'zh' ? "太阳海岸休闲公园" : locale === 'en' ? "Costa del Sol Recreational Park" : "Parque Recreativo Costa del Sol"}</a></li><li><a className="underline" href={`/${locale}/lugares/el-boqueron`}>{locale === 'zh' ? "埃尔博克龙国家公园" : locale === 'en' ? "El Boquerón National Park" : "Parque Nacional El Boquerón"}</a></li><li><a className="underline" href={`/${locale}/lugares/el-imposible`}>{locale === 'zh' ? "埃尔因波西布莱国家公园" : locale === 'en' ? "El Imposible National Park" : "Parque Nacional El Imposible"}</a></li><li><a className="underline" href={`/${locale}/lugares/parque-infantil`}>{locale === 'zh' ? "儿童游乐公园" : locale === 'en' ? "Children’s Amusement Park" : "Parque Infantil de Diversiones"}</a></li><li><a className="underline" href={`/${locale}/lugares/muelle-turistico-la-libertad`}>{locale === 'zh' ? "拉利伯塔德旅游码头" : locale === 'en' ? "La Libertad Tourist Pier" : "Muelle Turístico del Puerto de La Libertad"}</a></li><li><a className="underline" href={`/${locale}/lugares/museo-regional-oriente`}>{locale === 'zh' ? "萨尔瓦多东部地区博物馆" : locale === 'en' ? "Museum of the Eastern Region" : "Museo Regional de Oriente"}</a></li></ul></div></section>
         <SeasonsSection />
         <PersonasSection />
