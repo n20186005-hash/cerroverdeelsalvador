@@ -1,0 +1,715 @@
+{
+  "santa-ana-volcan": {
+    "kind": "volcano",
+    "address": {
+      "es": "Parque Natural Cerro Verde, Complejo Los Volcanes, Santa Ana",
+      "en": "Cerro Verde Natural Park, Los Volcanes Complex, Santa Ana",
+      "zh": "圣安娜省火山群，绿山自然公园集合点"
+    },
+    "es": {
+      "tagline": "Un ascenso guiado hasta la laguna del Ilamatepec",
+      "tip": "Reserva la mañana completa para el ascenso. Lleva agua y una capa cortaviento para el borde expuesto.",
+      "highlight": "Laguna cratérica, paredes del Ilamatepec y vistas durante la subida."
+    },
+    "en": {
+      "tagline": "A guided climb to Ilamatepec’s crater lake",
+      "tip": "Set aside the whole morning for the hike. Bring water and a windproof layer for the exposed rim.",
+      "highlight": "Crater lake, Ilamatepec’s inner walls and views on the ascent."
+    },
+    "zh": {
+      "tagline": "跟随向导登上伊拉马特佩克火山口",
+      "tip": "把整个上午留给登山，带足饮水，并为开阔风大的火山口准备防风外套。",
+      "highlight": "火山口湖、伊拉马特佩克内壁与上山沿途视野。"
+    }
+  },
+  "izalco-volcan": {
+    "kind": "volcano",
+    "address": {
+      "es": "Punto de reunión del ascenso a Izalco: Parque Natural Cerro Verde, Complejo Los Volcanes",
+      "en": "Meeting point for the Izalco hike: Cerro Verde Natural Park, Los Volcanes Complex",
+      "zh": "伊萨尔科登山集合点：火山群内的绿山自然公园"
+    },
+    "es": {
+      "tagline": "Un cono de lava oscura al otro lado del bosque nuboso",
+      "tip": "Haz primero la foto panorámica en Cerro Verde y deja el resto de la jornada para el descenso y la subida de vuelta.",
+      "highlight": "Panorámica del cono desde Cerro Verde y cambio de terreno al salir del bosque."
+    },
+    "en": {
+      "tagline": "A dark lava cone across from the cloud forest",
+      "tip": "Take your panorama from Cerro Verde first, then allow the rest of the outing for the descent and climb back.",
+      "highlight": "Cone views from Cerro Verde and changing terrain beyond the forest."
+    },
+    "zh": {
+      "tagline": "云雾林对面那座深色火山锥",
+      "tip": "先在绿山拍火山全景，再把余下时间留给下坡和爬回公园。",
+      "highlight": "从绿山远眺火山锥，出森林后观察地面变化。"
+    }
+  },
+  "lago-coatepeque": {
+    "kind": "lake",
+    "address": {
+      "es": "Cuenca del Lago de Coatepeque, departamento de Santa Ana",
+      "en": "Lake Coatepeque basin, Santa Ana department",
+      "zh": "圣安娜省科阿特佩克湖流域"
+    },
+    "es": {
+      "tagline": "Una caldera que se descubre desde el mirador y la orilla",
+      "tip": "Elige primero una terraza alta y después un punto de orilla. Guarda cada destino antes de salir, porque la carretera de ribera y los miradores están a distinta altura.",
+      "highlight": "Laderas de la caldera, curvas de la ribera y vistas desde distintas alturas."
+    },
+    "en": {
+      "tagline": "A volcanic caldera seen from above and from the shore",
+      "tip": "Pick a high terrace and then a lakeside stop. Save both destinations before leaving because the shore road and viewpoints sit at different elevations.",
+      "highlight": "Caldera slopes, curves along the shore and views from different elevations."
+    },
+    "zh": {
+      "tagline": "从高处和湖岸看同一座火山口湖",
+      "tip": "先选一个高处观景点，再选一个湖岸停靠点。出发前分别保存两个目的地，上下两段公路的海拔不同。",
+      "highlight": "火山口山坡、湖岸曲线和不同高度的观景视野。"
+    }
+  },
+  "catedral-santa-ana": {
+    "kind": "church",
+    "address": {
+      "es": "1.ª Avenida Sur, frente al Parque Libertad, Santa Ana",
+      "en": "1st Avenue South, across from Parque Libertad, Santa Ana",
+      "zh": "圣安娜市第一南大道，自由公园对面"
+    },
+    "es": {
+      "tagline": "Dos torres neogóticas en el corazón de Santa Ana",
+      "tip": "Empieza con la vista de las dos torres desde el parque y deja tiempo para estudiar la portada al acercarte. Si hay misa, haz el tramo exterior primero.",
+      "highlight": "Arcos apuntados, molduras de la portada y dos torres que se ven juntas desde la plaza."
+    },
+    "en": {
+      "tagline": "Two neo-Gothic towers in the heart of Santa Ana",
+      "tip": "Take in both towers from the park, then leave time to look closely at the entrance. If Mass is underway, start with the exterior.",
+      "highlight": "Pointed arches, doorway mouldings and both towers framed by the square."
+    },
+    "zh": {
+      "tagline": "圣安娜老城中心的哥特复兴式双塔",
+      "tip": "先在公园看完整双塔，再慢慢走近看门廊。遇到弥撒，就把外观安排在前面。",
+      "highlight": "尖拱、门廊线脚与从广场一眼可见的双塔。"
+    }
+  },
+  "parque-libertad-santa-ana": {
+    "kind": "square",
+    "address": {
+      "es": "Parque Libertad, centro histórico de Santa Ana",
+      "en": "Parque Libertad, historic center of Santa Ana",
+      "zh": "圣安娜老城，自由公园"
+    },
+    "es": {
+      "tagline": "Una vuelta entre la catedral, el teatro y el palacio municipal",
+      "tip": "Da una primera vuelta completa para orientarte. Después elige la catedral o el teatro y reserva tiempo adicional si vas a entrar.",
+      "highlight": "Arbolado de la plaza y fachadas de tres edificios que cuentan la historia del centro."
+    },
+    "en": {
+      "tagline": "A circuit of the cathedral, theatre and city hall",
+      "tip": "Make a full lap first to get your bearings. Then choose the cathedral or theatre and allow extra time if you plan to go inside.",
+      "highlight": "Tree cover and three landmark façades that tell the story of the city center."
+    },
+    "zh": {
+      "tagline": "一圈看遍主教座堂、剧院和市政厅",
+      "tip": "先绕广场一圈熟悉方位，再挑主教座堂或剧院细看。有入内计划就另外留时间。",
+      "highlight": "广场树荫与讲述老城历史的三座地标建筑。"
+    }
+  },
+  "palacio-municipal-santa-ana": {
+    "kind": "civic",
+    "address": {
+      "es": "Palacio Municipal, frente al Parque Libertad, Santa Ana",
+      "en": "City Hall, facing Parque Libertad, Santa Ana",
+      "zh": "圣安娜自由公园对面，市政厅"
+    },
+    "es": {
+      "tagline": "La galería de arcos que marca el lado cívico de la plaza",
+      "tip": "Mira el edificio entero desde el parque antes de caminar hacia sus arcos. La vista frontal sirve para comparar el ritmo de las columnas y sus distintas alturas.",
+      "highlight": "Arquería repetida, alineación de columnas y perspectiva desde el jardín público."
+    },
+    "en": {
+      "tagline": "The arcade on the civic side of the square",
+      "tip": "See the full building from the square before walking toward the arches. The frontal view lets you compare the rhythm and heights of the columns.",
+      "highlight": "Repeating arches, aligned columns and a view from the public garden."
+    },
+    "zh": {
+      "tagline": "自由公园一侧的市政厅拱廊",
+      "tip": "先从广场看完整建筑，再沿拱廊走近。正面视角方便比较柱列的间距和高低。",
+      "highlight": "连续拱券、整齐柱列与公共花园的正面视角。"
+    }
+  },
+  "calvario-santa-ana": {
+    "kind": "church",
+    "address": {
+      "es": "Iglesia El Calvario, centro histórico de Santa Ana",
+      "en": "El Calvario Church, historic center of Santa Ana",
+      "zh": "圣安娜老城，加尔瓦里奥教堂"
+    },
+    "es": {
+      "tagline": "Columnas y campanario en una segunda parada religiosa de Santa Ana",
+      "tip": "Camina desde el entorno del Parque Libertad y compara el pórtico con la fachada apuntada de la catedral. Cruza para ver el campanario en el contexto de la calle.",
+      "highlight": "Pórtico de columnas, campanario y contraste con el gótico de la catedral."
+    },
+    "en": {
+      "tagline": "A columned portico and bell tower on a second church stop",
+      "tip": "Walk from the Parque Libertad area and compare the portico with the cathedral’s pointed façade. Cross the street to see how the bell tower sits in the streetscape.",
+      "highlight": "Columned portico, bell tower and a contrast with the cathedral’s Gothic detailing."
+    },
+    "zh": {
+      "tagline": "从老城主广场步行去看柱廊和钟塔",
+      "tip": "从自由公园一带步行前往，比较这座柱廊与主教座堂的尖拱。过街后可以把钟塔连同街景一起看。",
+      "highlight": "柱廊、钟塔，以及与主教座堂哥特式细部的对照。"
+    }
+  },
+  "laguna-cuscachapa": {
+    "kind": "lagoon",
+    "address": {
+      "es": "Laguna Cuzcachapa, Chalchuapa, Santa Ana",
+      "en": "Cuzcachapa Lagoon, Chalchuapa, Santa Ana",
+      "zh": "圣安娜省查尔丘阿帕，库斯卡查帕潟湖"
+    },
+    "es": {
+      "tagline": "Una ribera tranquila cerca de los recintos arqueológicos de Chalchuapa",
+      "tip": "Deja la laguna para después de Tazumal o Casa Blanca. Busca un tramo accesible desde el pueblo y toma una foto con árboles en primer plano.",
+      "highlight": "Agua, árboles de ribera y una parada al aire libre después del circuito arqueológico."
+    },
+    "en": {
+      "tagline": "A quiet shore near Chalchuapa’s archaeological sites",
+      "tip": "Save the lagoon for after Tazumal or Casa Blanca. Find a shore section you can reach from town and frame the water with trees in front.",
+      "highlight": "Water, shoreline trees and outdoor time after the archaeological sites."
+    },
+    "zh": {
+      "tagline": "查尔丘阿帕考古遗址附近的湖岸短停",
+      "tip": "把湖岸安排在塔苏马尔或卡萨布兰卡之后。从镇里找一段可到达的岸边，用树木作前景拍湖面。",
+      "highlight": "湖水、岸边树木与考古游后的户外停留点。"
+    }
+  },
+  "iglesia-santiago-chalchuapa": {
+    "kind": "santiago",
+    "address": {
+      "es": "6.ª Avenida Norte y 4.ª Calle Poniente, Barrio Santa Cruz, Chalchuapa",
+      "en": "6th Avenue North and 4th Street West, Barrio Santa Cruz, Chalchuapa",
+      "zh": "查尔丘阿帕圣克鲁斯街区，第六北大道与第四西街交会处"
+    },
+    "es": {
+      "tagline": "Un templo histórico en el barrio Santa Cruz",
+      "tip": "Empieza por la portada desde la esquina y retrocede para ver el remate completo. Deja las visitas a Tazumal y Casa Blanca como paradas con entrada propia.",
+      "highlight": "Portada y remate escalonado alrededor del eje central de la fachada."
+    },
+    "en": {
+      "tagline": "A historic church in Barrio Santa Cruz",
+      "tip": "Start at the corner for the doorway, then step back for the full upper façade. Keep Tazumal and Casa Blanca as separate stops with their own entrances.",
+      "highlight": "Doorway and stepped upper edge arranged around the façade’s centerline."
+    },
+    "zh": {
+      "tagline": "圣克鲁斯街区的圣雅各教堂",
+      "tip": "先在街角看门廊，再退远看完整立面。塔苏马尔与卡萨布兰卡各有入口，可另行安排。",
+      "highlight": "由立面中轴串起的门廊和阶梯状顶部。"
+    }
+  },
+  "laguna-verde-apaneca": {
+    "kind": "lagoon",
+    "address": {
+      "es": "Laguna Verde, acceso desde el distrito de Apaneca, Ahuachapán",
+      "en": "Laguna Verde, approach from Apaneca, Ahuachapán",
+      "zh": "阿瓦查潘省，从阿帕内卡上山至绿湖"
+    },
+    "es": {
+      "tagline": "Una laguna volcánica en las alturas de Apaneca",
+      "tip": "Cierra tu plan de transporte en Apaneca antes de subir. Ya en la orilla, mira el borde de vegetación desde un punto firme.",
+      "highlight": "Vegetación de ribera, laderas altas y terreno de origen volcánico."
+    },
+    "en": {
+      "tagline": "A volcanic lagoon in the Apaneca highlands",
+      "tip": "Arrange your transport in Apaneca before going uphill. At the shore, find firm ground and look along the vegetation line.",
+      "highlight": "Shoreline plants, high slopes and terrain shaped by volcanic activity."
+    },
+    "zh": {
+      "tagline": "阿帕内卡高地的火山绿湖",
+      "tip": "在阿帕内卡先安排好上山和返程。在稳固的岸边站定，沿着植被与水面的交界观察。",
+      "highlight": "岸边植物、高耸山坡和火山活动塑造的地形。"
+    }
+  },
+  "laguna-las-ninfas": {
+    "kind": "lagoon",
+    "address": {
+      "es": "Laguna Las Ninfas, acceso de montaña desde Apaneca, Ahuachapán",
+      "en": "Las Ninfas Lagoon, mountain approach from Apaneca, Ahuachapán",
+      "zh": "阿瓦查潘省，从阿帕内卡走山路至拉斯宁法斯湖"
+    },
+    "es": {
+      "tagline": "Un espejo de agua entre plantas flotantes y bosque",
+      "tip": "Guarda el acceso de Las Ninfas por separado. Dedica tiempo a mirar las hojas sobre el agua y deja margen para regresar por el mismo camino.",
+      "highlight": "Hojas flotantes y un anillo de vegetación alrededor de la lámina de agua."
+    },
+    "en": {
+      "tagline": "Water, floating plants and woodland",
+      "tip": "Save the Las Ninfas approach separately. Take time to look for leaves on the water and allow for the walk back on the same route.",
+      "highlight": "Floating leaves and a ring of plants around the water."
+    },
+    "zh": {
+      "tagline": "方寸水面上的浮水植物与山林",
+      "tip": "单独保存拉斯宁法斯湖入口。到岸边留点时间看浮在水上的叶片，再预留原路返回的时间。",
+      "highlight": "浮水叶片和环绕湖面的一圈植被。"
+    }
+  },
+  "apaneca": {
+    "kind": "town",
+    "address": {
+      "es": "Parque Central de Apaneca, Ahuachapán",
+      "en": "Central Park, Apaneca, Ahuachapán",
+      "zh": "阿瓦查潘省阿帕内卡中心公园"
+    },
+    "es": {
+      "tagline": "Calles en pendiente y café de montaña",
+      "tip": "Haz el paseo del parque a la iglesia antes de salir hacia la montaña. Deja las lagunas para excursiones aparte con un punto de recogida propio.",
+      "highlight": "Pendientes del pueblo, iglesia frente al parque y cafetales en el paisaje de montaña."
+    },
+    "en": {
+      "tagline": "Sloping streets and highland coffee",
+      "tip": "Walk from the park to the church before heading into the mountains. Treat the lagoons as separate outings with their own pickup points.",
+      "highlight": "Steep streets, church by the park and coffee farms in the mountain landscape."
+    },
+    "zh": {
+      "tagline": "坡道街巷与山地咖啡",
+      "tip": "先走镇中心公园到教堂这一段，再安排上山。去湖区另留时间，并确定返程上车点。",
+      "highlight": "陡坡街道、公园旁的教堂与山地咖啡园。"
+    }
+  },
+  "ataco": {
+    "kind": "town",
+    "address": {
+      "es": "Parque Central de Concepción de Ataco, Ahuachapán",
+      "en": "Central Park, Concepción de Ataco, Ahuachapán",
+      "zh": "阿瓦查潘省孔塞普西翁德阿塔科中心公园"
+    },
+    "es": {
+      "tagline": "Un paseo de murales, talleres y café",
+      "tip": "Pon el parque central como inicio y final. Elige un par de calles con murales y tómate una pausa en un café al regresar a la plaza.",
+      "highlight": "Murales pintados alrededor de ventanas y puertas, talleres y cafés cerca de la plaza."
+    },
+    "en": {
+      "tagline": "A walk through murals, workshops and cafés",
+      "tip": "Start and finish in the central park. Pick a couple of mural streets, then stop for coffee on the way back to the square.",
+      "highlight": "Murals painted around doors and windows, workshops and cafés near the square."
+    },
+    "zh": {
+      "tagline": "沿壁画街走进工坊和咖啡馆",
+      "tip": "把中心公园设为起终点。挑两条壁画街慢慢走，再回广场附近喝杯咖啡。",
+      "highlight": "沿门窗展开的壁画，以及广场附近的工坊和咖啡馆。"
+    }
+  },
+  "juayua": {
+    "kind": "town",
+    "address": {
+      "es": "Parque Central de Juayúa, Sonsonate",
+      "en": "Central Park, Juayúa, Sonsonate",
+      "zh": "松索纳特省瓦尤阿中心公园"
+    },
+    "es": {
+      "tagline": "Plaza, templo y puestos en el centro de Juayúa",
+      "tip": "Si tu prioridad es comer, reserva tiempo para recorrer los puestos de fin de semana. Para fotografiar la iglesia, empieza antes por el lado opuesto de la plaza.",
+      "highlight": "Templo de Santa Lucía y puestos de comida que dan otro ritmo al fin de semana."
+    },
+    "en": {
+      "tagline": "A square, church and food stalls in central Juayúa",
+      "tip": "If food is the priority, leave time to walk past the weekend stalls. For a church photo, start across the square before joining the market crowd.",
+      "highlight": "Santa Lucía Church and food stalls that change the town’s pace on weekends."
+    },
+    "zh": {
+      "tagline": "瓦尤阿中心的广场、教堂和美食摊",
+      "tip": "想逛吃就给周末摊位多留时间。想拍教堂，可先从广场对面取景，再走进集市。",
+      "highlight": "圣卢西亚教堂与周末带来集市气氛的美食摊。"
+    }
+  },
+  "chorros-calera": {
+    "kind": "guided",
+    "address": {
+      "es": "Los Chorros de la Calera, acceso desde Juayúa, Sonsonate",
+      "en": "Los Chorros de la Calera, approach from Juayúa, Sonsonate",
+      "zh": "松索纳特省，从瓦尤阿前往拉卡莱拉瀑布"
+    },
+    "es": {
+      "tagline": "Una garganta donde el agua brota de la roca",
+      "tip": "Organiza la salida en Juayúa y lleva calzado con agarre. Desde el primer tramo de roca mojada, elige una posición estable para mirar las cascadas.",
+      "highlight": "Surgencias en la pared rocosa, varios saltos de agua y bosque junto al cauce."
+    },
+    "en": {
+      "tagline": "A gorge where water pours through the rock",
+      "tip": "Arrange the outing in Juayúa and wear shoes with grip. From the first wet-rock section, look for a firm spot to view the cascades.",
+      "highlight": "Springs in the rock face, successive cascades and woodland beside the stream."
+    },
+    "zh": {
+      "tagline": "顺着岩壁水声走进拉卡莱拉峡谷",
+      "tip": "在瓦尤阿安排好出发，穿防滑鞋。遇到第一段湿岩时，找稳固的位置观察瀑布。",
+      "highlight": "岩壁渗泉、多道瀑布及溪流旁的林木。"
+    }
+  },
+  "salcoatitan": {
+    "kind": "town",
+    "address": {
+      "es": "Parque Central de Salcoatitán, Sonsonate",
+      "en": "Central Park, Salcoatitán, Sonsonate",
+      "zh": "松索纳特省萨尔科阿蒂坦中心公园"
+    },
+    "es": {
+      "tagline": "Un alto entre templos y cocina local",
+      "tip": "Recorre primero el borde de la plaza para comparar los edificios. Elige después un puesto o comedor y guarda el regreso en transporte si sigues por la Ruta de las Flores.",
+      "highlight": "Fachadas de templos, escala de la plaza y un alto para comer en el centro."
+    },
+    "en": {
+      "tagline": "A stop for church façades and local food",
+      "tip": "Circle the square first to compare the buildings. Then pick a stall or dining room and keep your onward transport in mind if following the Flower Route.",
+      "highlight": "Church façades, the intimate scale of the square and a meal stop downtown."
+    },
+    "zh": {
+      "tagline": "在小镇广场看教堂、吃当地料理",
+      "tip": "先绕广场比较几座建筑，再挑一处小吃摊或餐馆。要继续走花之路，提前留意接驳方式。",
+      "highlight": "教堂外立面、小广场的尺度与镇中心的餐饮停留。"
+    }
+  },
+  "nahuizalco": {
+    "kind": "town",
+    "address": {
+      "es": "Parque Central de Nahuizalco, Sonsonate",
+      "en": "Central Park, Nahuizalco, Sonsonate",
+      "zh": "松索纳特省纳维萨尔科中心公园"
+    },
+    "es": {
+      "tagline": "Tejidos de fibra y vida de mercado",
+      "tip": "Empieza de día para ver los talleres y comparar los acabados de las piezas. Si quieres quedarte al mercado nocturno, fija de antemano el punto de regreso.",
+      "highlight": "Cestería, muebles tejidos y acabados de fibra que se distinguen mejor de cerca."
+    },
+    "en": {
+      "tagline": "Woven fibres and market life",
+      "tip": "Start in daylight to see the workshops and compare how the pieces are finished. If staying for the night market, arrange your pickup in advance.",
+      "highlight": "Baskets, woven furniture and fibre finishes best seen up close."
+    },
+    "zh": {
+      "tagline": "在市集里看纤维编织工艺",
+      "tip": "白天先逛工坊，比较手工品的收边和织法。打算留下逛夜市，就先约定返程地点。",
+      "highlight": "适合近看的篮筐、编织家具与不同纤维收边。"
+    }
+  },
+  "ahuachapan": {
+    "kind": "square",
+    "address": {
+      "es": "Parque Concordia, frente a la alcaldía, Ahuachapán",
+      "en": "Parque Concordia, opposite city hall, Ahuachapán",
+      "zh": "阿瓦查潘市政厅对面，协和公园"
+    },
+    "es": {
+      "tagline": "Un paseo cívico frente a la iglesia de la Asunción",
+      "tip": "Cruza el parque desde el lado de la alcaldía y mira cómo cambia la perspectiva de la parroquia. Haz esta parada urbana antes de salir a los termales.",
+      "highlight": "Plaza abierta, alcaldía y vista despejada de las torres de La Asunción."
+    },
+    "en": {
+      "tagline": "A civic square facing La Asunción church",
+      "tip": "Cross from the city hall side and watch the perspective on the church change. Make this town stop before heading out to the springs.",
+      "highlight": "Open square, city hall and an unobstructed view of La Asunción’s towers."
+    },
+    "zh": {
+      "tagline": "圣母升天教堂对面的协和公园",
+      "tip": "从市政厅一侧穿过广场，看看教堂的视角如何变化。城区这一站可排在前往温泉之前。",
+      "highlight": "开阔广场、市政厅与圣母升天教堂的完整塔楼视野。"
+    }
+  },
+  "termales-santa-teresa": {
+    "kind": "thermal",
+    "address": {
+      "es": "Carretera entre Ahuachapán y Ataco, a 2 km del centro de Ahuachapán",
+      "en": "Road between Ahuachapán and Ataco, 2 km from central Ahuachapán",
+      "zh": "阿瓦查潘至阿塔科公路，距阿瓦查潘市中心约 2 公里"
+    },
+    "es": {
+      "tagline": "Pozas termales escalonadas entre senderos arbolados",
+      "tip": "Empieza en recepción para elegir la modalidad de visita y conocer las zonas incluidas. Lleva sandalias con agarre para moverte entre terrazas.",
+      "highlight": "Terrazas con piscinas, pasos de piedra y zonas arboladas para descansar."
+    },
+    "en": {
+      "tagline": "Tiered thermal pools among wooded paths",
+      "tip": "Start at reception to choose your visit type and find out which areas it includes. Bring grippy sandals for the paths between terraces.",
+      "highlight": "Terraced pools, stone paths and wooded areas for resting."
+    },
+    "zh": {
+      "tagline": "树荫步道之间的阶梯温泉池",
+      "tip": "先到接待处选入场方式并问清包含的区域。各层水池之间要步行，带防滑凉鞋。",
+      "highlight": "阶梯池、石径和方便休息的树荫区。"
+    }
+  },
+  "laguna-el-espino": {
+    "kind": "lagoon",
+    "address": {
+      "es": "Laguna El Espino, carretera a Las Chinamas, Ahuachapán",
+      "en": "El Espino Lagoon, Las Chinamas road, Ahuachapán",
+      "zh": "阿瓦查潘通往拉斯奇纳马斯的公路旁，埃尔斯皮诺湖"
+    },
+    "es": {
+      "tagline": "Un humedal al borde de la carretera de Las Chinamas",
+      "tip": "Elige un solo tramo público de orilla. Desde una posición lateral podrás incluir agua, vegetación y la ladera del fondo en el mismo encuadre.",
+      "highlight": "Lámina de agua, vegetación de humedal y el perfil de la cuenca desde la orilla."
+    },
+    "en": {
+      "tagline": "A wetland beside the Las Chinamas road",
+      "tip": "Choose one public stretch of shore. A side angle will bring the water, vegetation and distant slope into a single frame.",
+      "highlight": "Water, wetland plants and the basin’s outline from the shore."
+    },
+    "zh": {
+      "tagline": "拉斯奇纳马斯公路旁的湿地湖泊",
+      "tip": "选一段公共湖岸停留即可。从侧面取景，能把水面、植被和远处山坡放进同一画面。",
+      "highlight": "湖面、湿地植被与从岸上看到的湖盆轮廓。"
+    }
+  },
+  "parque-central-izalco": {
+    "kind": "town",
+    "address": {
+      "es": "Centro histórico de Izalco, Sonsonate",
+      "en": "Historic center of Izalco, Sonsonate",
+      "zh": "松索纳特省伊萨尔科老城"
+    },
+    "es": {
+      "tagline": "Casas de corredor, plaza y campanarios",
+      "tip": "Empieza en la plaza y usa las torres para orientarte. Pasa por la Casa Barrientos antes de elegir uno de los dos templos como siguiente parada.",
+      "highlight": "Corredores de casas históricas y campanarios que ayudan a orientarse a pie."
+    },
+    "en": {
+      "tagline": "Veranda houses, a town square and bell towers",
+      "tip": "Begin in the square and use the towers to orient yourself. Pass Casa Barrientos before choosing one of the two churches for your next stop.",
+      "highlight": "Historic verandas and bell towers that help you orient yourself on foot."
+    },
+    "zh": {
+      "tagline": "从中心广场走向廊道老宅与钟塔",
+      "tip": "从广场出发，用远处钟塔辨方向。先经过巴里恩托斯宅邸，再选一座教堂继续走。",
+      "highlight": "历史宅邸廊道与步行时可辨方向的钟塔。"
+    }
+  },
+  "iglesia-asuncion-izalco": {
+    "kind": "church",
+    "address": {
+      "es": "Iglesia de La Asunción, barrio La Asunción, Izalco",
+      "en": "La Asunción Church, La Asunción neighborhood, Izalco",
+      "zh": "伊萨尔科圣母升天街区，圣母升天教堂"
+    },
+    "es": {
+      "tagline": "El templo en uso y las huellas de un conjunto más antiguo",
+      "tip": "Empieza por la calle para reconocer qué muros pertenecen al conjunto antiguo. Sigue después hacia la portada del templo en uso.",
+      "highlight": "Materiales del conjunto antiguo y la fachada del templo que sigue en uso."
+    },
+    "en": {
+      "tagline": "A working church beside remnants of an earlier complex",
+      "tip": "Start on the street to distinguish the walls of the earlier complex, then walk toward the doorway of the church still in use.",
+      "highlight": "Materials from the older complex and the façade of the church still in use."
+    },
+    "zh": {
+      "tagline": "现用教堂与旧建筑遗存相邻",
+      "tip": "先从街上辨认旧建筑的墙体，再走向现用教堂的门廊。",
+      "highlight": "旧建筑的墙体材料与仍在使用的教堂立面。"
+    }
+  },
+  "iglesia-dolores-izalco": {
+    "kind": "church",
+    "address": {
+      "es": "Iglesia Nuestra Señora de los Dolores, Izalco, Sonsonate",
+      "en": "Nuestra Señora de los Dolores Church, Izalco, Sonsonate",
+      "zh": "松索纳特省伊萨尔科，圣母七苦教堂"
+    },
+    "es": {
+      "tagline": "Un frente simétrico entre dos torres",
+      "tip": "Localiza primero la parroquia por su nombre. Desde la acera opuesta mira las dos torres y luego acércate a los detalles del acceso.",
+      "highlight": "Remate central, torres laterales y detalles por encima de la puerta."
+    },
+    "en": {
+      "tagline": "A symmetrical façade between two towers",
+      "tip": "Find the parish by name. Look at both towers from the opposite pavement, then cross to see the entrance details.",
+      "highlight": "Central crest, flanking towers and details above the doorway."
+    },
+    "zh": {
+      "tagline": "双塔之间的对称教堂立面",
+      "tip": "先按堂区名称定位。从对面人行道看双塔，再过街看入口细节。",
+      "highlight": "中央山墙、两侧塔楼与门上的细部装饰。"
+    }
+  },
+  "catedral-sonsonate": {
+    "kind": "church",
+    "address": {
+      "es": "Catedral de la Santísima Trinidad, frente al Parque Rafael Campo, Sonsonate",
+      "en": "Holy Trinity Cathedral, opposite Parque Rafael Campo, Sonsonate",
+      "zh": "松索纳特拉斐尔·坎波公园对面，圣三一主教座堂"
+    },
+    "es": {
+      "tagline": "La fachada azul y blanca frente al Parque Rafael Campo",
+      "tip": "Cruza la plaza antes de acercarte al templo. Desde el lado opuesto puedes encuadrar la fachada completa y luego decidir si visitas el interior.",
+      "highlight": "Fachada azul y blanca que se recorta frente a la plaza cívica."
+    },
+    "en": {
+      "tagline": "A blue-and-white façade across from Parque Rafael Campo",
+      "tip": "Cross the square before approaching the church. The far side gives you room for the full façade, then you can decide whether to go inside.",
+      "highlight": "A blue-and-white façade facing the civic square."
+    },
+    "zh": {
+      "tagline": "拉斐尔·坎波公园对面的蓝白双塔",
+      "tip": "先走到广场对面拍完整立面，再去教堂门口安排入内。",
+      "highlight": "面对公共广场的蓝白教堂立面。"
+    }
+  },
+  "parque-central-sonsonate": {
+    "kind": "square",
+    "address": {
+      "es": "Parque Rafael Campo, centro histórico de Sonsonate",
+      "en": "Parque Rafael Campo, historic center of Sonsonate",
+      "zh": "松索纳特老城，拉斐尔·坎波公园"
+    },
+    "es": {
+      "tagline": "Quiosco, fuente y catedral en una misma vuelta",
+      "tip": "Atraviesa la plaza hacia el quiosco y vuelve por el costado de la catedral. Si sigues al museo ferroviario, marca la estación como destino aparte.",
+      "highlight": "Quiosco como punto de encuentro, fuente y vista hacia la catedral."
+    },
+    "en": {
+      "tagline": "A bandstand, fountain and cathedral in one loop",
+      "tip": "Cross to the bandstand and return along the cathedral side. If continuing to the railway museum, save the station as a separate stop.",
+      "highlight": "A bandstand meeting point, fountain and view toward the cathedral."
+    },
+    "zh": {
+      "tagline": "沿广场一圈看凉亭、喷泉和主教座堂",
+      "tip": "穿过广场到凉亭，再沿教堂一侧走回。若去铁路博物馆，另存旧车站的定位。",
+      "highlight": "可作集合点的凉亭、喷泉与教堂视野。"
+    }
+  },
+  "museo-ferrocarril-sonsonate": {
+    "kind": "rail",
+    "address": {
+      "es": "Calle Obispo Marroquín, antigua estación frente al Mercado El Ángel, Sonsonate",
+      "en": "Obispo Marroquín Street, old station opposite Mercado El Ángel, Sonsonate",
+      "zh": "松索纳特奥比斯波·马罗金街，埃尔安赫尔市场对面旧车站"
+    },
+    "es": {
+      "tagline": "Vías, andén y locomotoras de la antigua estación",
+      "tip": "Entra por el recinto de la estación frente al mercado y pregunta en recepción por el andén. Mira primero la relación entre vías y edificio, luego fíjate en cada pieza.",
+      "highlight": "Locomotoras, andén y trazado de las vías dentro del recinto de la estación."
+    },
+    "en": {
+      "tagline": "Tracks, platform and locomotives at the old station",
+      "tip": "Enter the station grounds opposite the market and ask reception about the platform. Look first at how the tracks relate to the station, then examine individual vehicles.",
+      "highlight": "Locomotives, platform and track layout within the station grounds."
+    },
+    "zh": {
+      "tagline": "在旧车站看站台、铁轨与机车",
+      "tip": "从市场对面的旧车站入口进去，在接待处问清去站台的路线。先看轨道和站房的布局，再逐一看车辆。",
+      "highlight": "旧站范围内的机车、站台与轨道布局。"
+    }
+  },
+  "barra-santiago": {
+    "kind": "coast",
+    "address": {
+      "es": "Barra de Santiago, distrito de Jujutla, Ahuachapán",
+      "en": "Barra de Santiago, Jujutla district, Ahuachapán",
+      "zh": "阿瓦查潘省胡胡特拉区，圣地亚哥沙洲"
+    },
+    "es": {
+      "tagline": "Mar abierto a un lado, manglares y estero al otro",
+      "tip": "Decide si tu primera parada es la playa o el embarcadero. Si sales en lancha, acuerda con el operador dónde desembarcas y cómo vuelves a la carretera.",
+      "highlight": "Dos paisajes en una misma barra: oleaje abierto y estero entre manglares."
+    },
+    "en": {
+      "tagline": "Open sea on one side, mangroves and estuary on the other",
+      "tip": "Decide whether to start at the beach or boat landing. If going out by boat, agree on the landing point and how to get back to the road.",
+      "highlight": "Two landscapes on one sandbar: open surf and a mangrove estuary."
+    },
+    "zh": {
+      "tagline": "沙洲一边是外海，另一边是红树林河口",
+      "tip": "先决定去海滩还是码头。若乘船，和运营者约好下船点及回公路的方式。",
+      "highlight": "同一道沙洲的两种景观：外海浪线与红树林河口。"
+    }
+  },
+  "playa-metalio": {
+    "kind": "coast",
+    "address": {
+      "es": "Playa Metalío, distrito de Acajutla, Sonsonate",
+      "en": "Metalío Beach, Acajutla district, Sonsonate",
+      "zh": "松索纳特省阿卡胡特拉区，梅塔利奥海滩"
+    },
+    "es": {
+      "tagline": "Arena abierta y horizonte en la costa occidental",
+      "tip": "Guarda el punto de acceso antes de caminar. Desde la arena seca puedes observar cómo las olas cambian el ancho de playa y volver por el mismo sendero.",
+      "highlight": "Franja de arena abierta, horizonte y líneas de oleaje que cambian junto a la costa."
+    },
+    "en": {
+      "tagline": "Open sand and a broad horizon on the west coast",
+      "tip": "Save your beach access before walking. From dry sand, watch how the waves change the beach width, then return by the same path.",
+      "highlight": "Open sand, the horizon and shifting lines of surf along the coast."
+    },
+    "zh": {
+      "tagline": "西海岸开阔的沙滩与地平线",
+      "tip": "步行前先保存下海滩的入口。在干沙上看浪线如何改变沙滩宽度，结束后从原入口返回。",
+      "highlight": "开阔沙面、海平线与在岸边变化的浪线。"
+    }
+  },
+  "playa-los-cobanos": {
+    "kind": "coast",
+    "address": {
+      "es": "Los Cóbanos, distrito de Acajutla, Sonsonate",
+      "en": "Los Cóbanos, Acajutla district, Sonsonate",
+      "zh": "松索纳特省阿卡胡特拉区，洛斯科瓦诺斯"
+    },
+    "es": {
+      "tagline": "Costa de roca volcánica y un paisaje marino protegido",
+      "tip": "Empieza en el poblado y busca una vista desde tierra firme. Si quieres salir al agua, separa el paseo de orilla de las actividades contratadas con operadores locales.",
+      "highlight": "Roca volcánica oscura, poblado pesquero y área marina protegida."
+    },
+    "en": {
+      "tagline": "Volcanic rock along a protected stretch of coast",
+      "tip": "Start in the village and find a view from firm ground. If going on the water, plan your shoreline walk and any operator-led outing separately.",
+      "highlight": "Dark volcanic rock, a fishing village and a protected marine area."
+    },
+    "zh": {
+      "tagline": "受保护海岸上的深色火山岩",
+      "tip": "先到村里，再找稳固的陆地观景点。想下水的话，把岸边步行和运营者带领的水上行程分开安排。",
+      "highlight": "深色火山岩、渔村和受保护海域。"
+    }
+  },
+  "lago-guija": {
+    "kind": "lake",
+    "address": {
+      "es": "Ribera salvadoreña del Lago de Güija, sector de Metapán, Santa Ana",
+      "en": "Salvadoran shore of Lake Güija, Metapán area, Santa Ana",
+      "zh": "圣安娜省梅塔潘一带，圭哈湖萨尔瓦多侧湖岸"
+    },
+    "es": {
+      "tagline": "Un lago compartido entre El Salvador y Guatemala",
+      "tip": "Elige una ribera accesible desde Metapán antes de salir. Busca un primer plano vegetal y deja el resto de la jornada para otra parada concreta, sin intentar rodear todo el lago.",
+      "highlight": "Orilla salvadoreña, laderas lejanas y vistas abiertas sobre un lago fronterizo."
+    },
+    "en": {
+      "tagline": "A lake shared by El Salvador and Guatemala",
+      "tip": "Choose a shore access from Metapán before leaving. Frame the lake with vegetation in the foreground and leave time for another specific stop instead of trying to circle the lake.",
+      "highlight": "The Salvadoran shore, distant hills and wide views over a border lake."
+    },
+    "zh": {
+      "tagline": "萨尔瓦多与危地马拉之间的宽阔湖面",
+      "tip": "离开梅塔潘前先选定一段可到达的湖岸。用岸边植被作前景拍湖面，再把余下时间留给另一处具体地点。",
+      "highlight": "萨尔瓦多一侧的湖岸、远山与跨境湖泊开阔水面。"
+    }
+  },
+  "metapan": {
+    "kind": "church",
+    "address": {
+      "es": "Iglesia San Pedro Apóstol, centro histórico de Metapán, Santa Ana",
+      "en": "San Pedro Apóstol Church, historic center of Metapán, Santa Ana",
+      "zh": "圣安娜省梅塔潘老城，圣伯多禄教堂"
+    },
+    "es": {
+      "tagline": "Una portada monumental en el centro de Metapán",
+      "tip": "Dedica primero unos minutos a mirar la fachada desde lejos y después estudia las molduras de la puerta. Guarda un segundo punto de mapa si sigues al lago de Güija.",
+      "highlight": "Molduras de la portada, torres y proporciones de una iglesia declarada monumento nacional."
+    },
+    "en": {
+      "tagline": "A landmark doorway in central Metapán",
+      "tip": "Take in the façade from a distance, then look closely at the doorway moulding. Save a second map pin if continuing to Lake Güija.",
+      "highlight": "Doorway mouldings, towers and proportions of a church listed as a national monument."
+    },
+    "zh": {
+      "tagline": "梅塔潘老城中心的历史教堂门廊",
+      "tip": "先退远看整体立面，再走近看门廊线脚。接下来要去圭哈湖的话，另保存湖岸入口。",
+      "highlight": "国家级古迹教堂的门廊线脚、塔楼与立面比例。"
+    }
+  }
+}
